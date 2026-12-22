@@ -12,7 +12,7 @@
 | TM 사례 20건과 당시 Console 반영 계획 | [Sites에서 사례 보기](https://cn8-tm-cases.je-park977258.chatgpt.site/) | [CN8 전체 ZIP](https://github.com/jueun-roai/roai-docs/releases/download/cn8-2026-12-22/CN8-2026-12-22.zip) |
 | 운영 이관 검증, 작업 이력, MP 실험과 장비별 근거 | [문서 목록](projects/cn8/README.md) | [CN8 전체 ZIP](https://github.com/jueun-roai/roai-docs/releases/download/cn8-2026-12-22/CN8-2026-12-22.zip) |
 
-GitHub에서 파일을 받으려면 이 비공개 저장소에 접근할 수 있어야 합니다. Sites와 문서 속 사내 서비스에는 각 서비스의 권한이 적용됩니다. 내려받은 파일은 프로젝트 자료를 열람할 수 있는 구성원에게만 공유해 주세요.
+이 저장소와 [다운로드 파일](https://github.com/jueun-roai/roai-docs/releases/tag/cn8-2026-12-22)은 GitHub 로그인 없이 열 수 있습니다. Sites와 문서 속 사내 서비스 링크에는 각 서비스의 접근 권한이 적용됩니다.
 
 ## 새 프로젝트와 문서 추가
 
