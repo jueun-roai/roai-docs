@@ -9,7 +9,7 @@ aside,footer{font-size:14px;color:#506270}ol{list-style:none;margin:22px 0 0 7px
 </style>
 <main><header><div>XELO　/　P-XF-75　　2026.12.15 – 12.22　KST</div>
 <h1>CN8 설정과 TM, 수동 AA를 Console prod 139로 이관했습니다</h1>
-<p>Workspace prod 26의 수동 AA 1,222건을 보존하고, Console dev 158에서 TM을 다시 계산했습니다. 12월 22일 운영 이관 후 4개 spec의 AA 배정과 순서, Pose Finder 상세 각도를 검증했습니다. MP는 운영 이관에서 제외했습니다.</p>
+<p>Workspace prod 26의 수동 AA 1,222건과 재계산한 TM을 <a href="https://xelo-console.in.roai.im/dashboard/projects/139/summary">Console prod 139</a>로 옮겼습니다. 12월 22일 이관 후 4개 spec의 AA 배정과 순서, Pose Finder 상세 각도를 검증했습니다. MP는 운영 이관에서 제외했습니다.</p>
 <nav><a href="https://linear.app/roai-company/project/cn8-재적재-및-엔진-실행-62a0e01dd577">Linear 프로젝트</a> <a href="https://linear.app/roai-company/issue/XEL-723/migrate-cn8-설정과-tm-수동-aa를-console-prod-139로-이관">XEL-723 진행 이력</a> <a href="CN8-Linear.csv">CSV 받기</a> <a href="../migration/CN8-AA.html">원본 AA 비교</a> <a href="../console-139/CN8-Console-139-verification.html">운영 검증 보고서</a></nav></header>
 <h2>12월 22일 프로젝트 완료</h2>
 <p>8개 milestone 모두 100%입니다. 프로젝트 티켓 19건 중 17건을 완료하고 2건을 취소했습니다. 열린 티켓은 없습니다.</p>
@@ -30,7 +30,7 @@ aside,footer{font-size:14px;color:#506270}ol{list-style:none;margin:22px 0 0 7px
 <h3><a href="https://linear.app/roai-company/issue/XEL-719/restore-cn8-수동-aa-1222건을-console-dev-158에-이관하고-원본과-대조">XEL-719</a> 수동 AA 배정과 작업 순서 복원</h3>
 <p>Workspace prod 26의 AA를 Console dev 158로 옮겼습니다. 6축 값이 있는 1,206건과 비어 있는 16건을 구분해 보존했습니다.</p>
 <div class="metric">AA 배정과 순서 일치 <b>1,222 / 1,222</b> 배정</div>
-<div class="sources"><a href="https://xelo-console.dev.roai.im/dashboard/projects/158/optimizer/auto-assign">관련 기록</a> <a href="../migration/CN8-AA.html">AA 비교</a></div>
+<div class="sources"><a href="https://xelo-console.in.roai.im/dashboard/projects/139/optimizer/auto-assign">Console prod 139 수동 AA</a> <a href="../migration/CN8-AA.html">AA 비교</a></div>
 </li>
 <li>
 <div class="when"><time datetime="2026-12-18">12.18</time> <span>신규 생성 및 완료</span></div>
@@ -44,14 +44,14 @@ aside,footer{font-size:14px;color:#506270}ol{list-style:none;margin:22px 0 0 7px
 <h3><a href="https://linear.app/roai-company/issue/XEL-721/restore-cn8-factory의-stand와-충돌-판정에-영향을-준-부품-5개">XEL-721</a> Factory 원본 형상 복원</h3>
 <p>stand 29개의 CAD를 교체하고 facility 8개를 추가했습니다. S155와 S160의 부품 3개, S153의 CYLINDER_ARM 2개를 복원해 AA와 일치한 배정이 64건 늘었습니다.</p>
 <div class="metric">base pose와 초기 6축 유지 <b>31 / 31</b> robot</div>
-<div class="sources"><a href="https://xelo-console.dev.roai.im/dashboard/factories/0001a280-c719-7dfb-86ae-266b0575b5f3/station-build">관련 기록</a> <a href="https://github.com/jueun-roai/roai-docs/tree/aff48144bad16e579fb2df295c6200d25e2f0d5e/projects/cn8/stand">stand 검증 기록 ↗</a></div>
+<div class="sources"><a href="https://xelo-console.in.roai.im/dashboard/factories/0001a139-0f04-7838-ad4f-1724683fa9f5/station-build">울산31공장 v2 Factory</a> <a href="https://github.com/jueun-roai/roai-docs/tree/aff48144bad16e579fb2df295c6200d25e2f0d5e/projects/cn8/stand">stand 검증 기록 ↗</a></div>
 </li>
 <li>
 <div class="when"><time datetime="2026-12-18">12.18</time> – 12.22 <span>신규 생성 및 완료</span></div>
 <h3><a href="https://linear.app/roai-company/issue/XEL-722/recalculate-cn8-tm을-수동-aa-기준으로-재계산하고-standard-결과-분리">XEL-722</a> 수동 AA 기준으로 TM 재계산</h3>
 <p>Standard 결과는 Console dev 163에 보관했습니다. S153 형상을 복원한 뒤 16개 작업을 재계산하고 108개 작업은 입력이 같아 기존 결과를 사용했습니다.</p>
 <div class="metric">Pose Finder 표본의 방향별 계산값 일치 <b>80,458 / 80,458</b> 방향</div>
-<div class="sources"><a href="https://xelo-console.dev.roai.im/dashboard/projects/158/optimizer/target-manager">관련 기록</a> <a href="s153-verified.json">저장 검증</a></div>
+<div class="sources"><a href="https://xelo-console.in.roai.im/dashboard/projects/139/optimizer/target-manager">Console prod 139 TM</a> <a href="s153-verified.json">저장 검증</a></div>
 </li>
 <li>
 <div class="when"><time datetime="2026-12-21">12.21</time> – 12.22 <span>기존 완료 참조</span></div>

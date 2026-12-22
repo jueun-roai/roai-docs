@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>CN8 | Console dev 158과 prod 139 최종 검증</title><style>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>CN8 | Console prod 139 최종 검증</title><style>
 @page{size:A4;margin:0}
 *{box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 body{margin:0;background:#eaf0f3;color:#152d3b;font:400 15.5px/1.56 Pretendard,'Pretendard Variable',-apple-system,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums;letter-spacing:-.015em}
@@ -31,7 +31,7 @@ small{font-size:.92em}
 </style></head><body>
 <section><header><b>XELO CONSOLE</b> &nbsp; / &nbsp; CN8 &nbsp; / &nbsp; 이관 결과<span>2026. 12. 22 &nbsp; KST</span></header><footer>Hyundai &nbsp; / &nbsp; Console dev 158 → Console prod 139<span>01 &nbsp; / &nbsp; 03</span></footer>
 <h1>CN8의 활성 spec 4개에서 이관 결과가 일치합니다</h1>
-<p class="lead"><a href="https://xelo-console.in.roai.im/dashboard/projects/139/optimizer/target-manager">Console prod 139</a>에서 Pose Finder 상세 각도가 정상 조회됩니다. <a href="https://xelo-console.dev.roai.im/dashboard/projects/158/optimizer/target-manager">Console dev 158</a>과 비교한 결과, 승인한 구성과 TM, AA <b>CN8 v2 | P26 All stations</b>에서 이관 누락을 발견하지 못했습니다.</p>
+<p class="lead"><a href="https://xelo-console.in.roai.im/dashboard/projects/139/optimizer/target-manager">Console prod 139</a>에서 Pose Finder 상세 각도가 정상 조회됩니다. 이관 직전의 Console dev 158과 대조한 결과, 4개 spec의 TM과 <a href="https://xelo-console.in.roai.im/dashboard/projects/139/optimizer/auto-assign">수동 AA</a> <b>CN8 v2 | P26 All stations</b>에서 누락된 항목은 없었습니다.</p>
 <h2>두 환경의 활성 데이터</h2>
 <p>station 9개, robot 31대, 고유 target 349개, filter 4개가 일치합니다. 여러 spec에서 쓰이는 target을 spec별로 합산하면 1,222건입니다. AA도 1,222건 모두 robot별 배정과 순서가 같습니다.</p>
 <div class="tot"><table><thead><tr><th>활성 spec</th><th>TM 전체</th><th>TM available¹</th><th>AA 배정</th><th>Pose Finder 파일</th></tr></thead><tbody><tr><td>Full HEV LHD</td><td>314</td><td>314</td><td>314</td><td>11,564</td></tr><tr><td>Full HEV RHD</td><td>312</td><td>311</td><td>312</td><td>11,484</td></tr><tr><td>Full ICE LHD</td><td>299</td><td>299</td><td>299</td><td>10,950</td></tr><tr><td>Full ICE RHD</td><td>297</td><td>297</td><td>297</td><td>10,847</td></tr><tr><td>합계</td><td>1,222</td><td>1,221</td><td>1,222</td><td>44,845</td></tr></tbody></table></div>
@@ -40,7 +40,7 @@ small{font-size:.92em}
 <h2>두 프로젝트에 남은 차이</h2>
 <ul><li><b>experiment</b>　dev에는 4개, prod에는 2개가 있습니다. 요청 범위에 따라 <b>CN8 | P26 AA for MP (154 partial)</b>와 <b>CN8 | P26 MP (154 partial)</b>는 제외했습니다.</li>
 <li><b>이전 기록</b>　dev의 TM 목록에는 삭제된 과거 spec 4개의 실행 기록도 남아 있습니다. prod에는 활성 spec 4개의 결과만 표시됩니다. 각 활성 spec의 TM과 지정 AA는 모두 COMPLETE입니다.</li>
-<li><b>프로젝트 정보</b>　prod는 기존 Project <b>CN8_ULSAN-jueun</b>, Factory <b>울산31공장-jueun</b>, Product <b>CN8-jueun</b>의 이름과 ID를 유지했습니다. target과 filter ID, 실행자 식별자는 환경별로 다릅니다. 확인 계정의 즐겨찾기는 dev에만 설정돼 있습니다.</li></ul>
+<li><b>프로젝트 정보</b>　운영 ID를 유지하고 12월 22일 17시 12분에 이름을 변경했습니다. Project는 <a href="https://xelo-console.in.roai.im/dashboard/projects/139/summary">CN8 Ulsan 31 v2</a>, Factory는 <a href="https://xelo-console.in.roai.im/dashboard/factories/0001a139-0f04-7838-ad4f-1724683fa9f5/station-build">울산31공장 v2</a>, Product는 <a href="https://xelo-console.in.roai.im/dashboard/products/0001a134-089e-7dff-90ae-c925052d5a0a/part-setup">CN8 v2</a>입니다. target과 filter ID, 실행자 식별자는 환경별로 다릅니다. 확인 계정의 즐겨찾기는 dev에만 설정돼 있습니다.</li></ul>
 </section>
 <section><header><b>XELO CONSOLE</b> &nbsp; / &nbsp; CN8 &nbsp; / &nbsp; 화면 대조<span>2026. 12. 22 &nbsp; KST</span></header><footer>Hyundai &nbsp; / &nbsp; Console dev 158 → Console prod 139<span>02 &nbsp; / &nbsp; 03</span></footer>
 <h1>첫 화면의 각도와 Joint Angle이 같습니다</h1>

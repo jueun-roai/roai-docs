@@ -39,19 +39,19 @@ footer p{margin-top:8px}
 <header>
 <div class="byline"><b>ROAI / CN8</b><time datetime="2026-12-22">2026년 12월 22일 기준</time></div>
 <h1>CN8 이관 결과와 검증 자료</h1>
-<p>Workspace prod 26의 수동 AA를 Console dev 158로 옮겨 TM을 다시 계산했습니다. Console prod 139로 이관한 뒤 4개 spec을 대조한 결과, <strong>AA 1,222건의 robot 배정과 작업 순서가 모두 일치했습니다.</strong></p>
+<p>Workspace prod 26의 수동 AA와 재계산한 TM을 <a href="https://xelo-console.in.roai.im/dashboard/projects/139/optimizer/target-manager">Console prod 139</a>로 이관했습니다. 이관 전후 4개 spec을 대조한 결과, <strong>AA 1,222건의 robot 배정과 작업 순서가 모두 일치했습니다.</strong></p>
 </header>
 <section>
 <h2>가이드와 검증 기록</h2>
 <ul>
 <li>
 <h3><a href="migration/CN8-AA.html#guide">CN8 이관 가이드</a></h3>
-<p>Workspace prod 26과 Console dev 158의 Factory, TM, AA를 비교합니다. 기존 AA의 pose와 재계산한 TM을 대조한 결과는 일치 1,094건, 차이 72건, 판정 보류 56건입니다.</p>
+<p>Workspace prod 26과 Console prod 139의 Factory, TM, AA를 비교합니다. 기존 AA의 pose와 재계산한 TM을 대조한 결과는 일치 1,094건, 차이 72건, 판정 보류 56건입니다.</p>
 <div class="links"><a href="migration/CN8-AA.html#report1">Factory 구성</a><a href="migration/CN8-AA.html#report1-3d">복원 전후 3D</a><a href="migration/CN8-AA.html#report3">TM 재계산과 AA 비교</a><a href="migration/CN8-AA.html#offset-44">Offset 44건의 손목 pose</a></div>
 </li>
 <li>
 <h3><a href="console-139/CN8-Console-139-verification.html">Console prod 139 최종 검증</a></h3>
-<p>Console dev 158과 spec별 TM 결과, AA 배정, Pose Finder 상세 각도를 대조한 화면입니다.</p>
+<p>이관 전후의 spec별 TM 결과, AA 배정, Pose Finder 상세 각도를 대조한 화면입니다.</p>
 <div class="links"><a href="console-139/CN8-Console-139-verification.pdf">검증 보고서 PDF</a></div>
 </li>
 <li>
