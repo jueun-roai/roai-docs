@@ -1,0 +1,2167 @@
+{
+ "spec": "HEV LHD",
+ "checked": "2026-12-18T09:13:35+09:00",
+ "operation": {
+  "id": "0001a286-7f21-7927-8d5e-bd8ae18705c0",
+  "action": "RUN_ENGINE",
+  "is_manually_modified": false,
+  "product_spec_id": "0001a281-c794-7882-be5c-61073832959c",
+  "project_snapshot_id": "141746d5-aa11-4fc4-b54d-785f35a5f805",
+  "config_preset_id": null,
+  "config_preset_name": "PP simulation only / no controller RCS / 25 of 31 robots",
+  "triggered_by": 341,
+  "triggered_at": "2026-12-18T00:13:28.354273Z",
+  "upstream_operation_id": "0001a286-4ea7-7f2b-93d9-89d3304b4756",
+  "external_execution_id": null,
+  "status": "COMPLETE",
+  "failed_reason": null,
+  "finished_at": "2026-12-18T00:13:28.354273Z"
+ },
+ "reports": [
+  {
+   "spec": "HEV LHD",
+   "station": "station_152",
+   "station_ct": 18992,
+   "robots": [
+    {
+     "robot": "S152-R01",
+     "robot_id": "0001a280-c7de-72a7-a987-62656af7af99",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2273,
+     "robot_ct": 18508.0,
+     "end": 18508,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0241",
+       0,
+       1955
+      ],
+      [
+       "FC0243",
+       1955,
+       3328
+      ],
+      [
+       "FC0242",
+       3328,
+       4697
+      ],
+      [
+       "FC0244",
+       4697,
+       6060
+      ],
+      [
+       "FC0329",
+       6060,
+       7442
+      ],
+      [
+       "FC0337",
+       7442,
+       8755
+      ],
+      [
+       "FC0336",
+       8755,
+       10097
+      ],
+      [
+       "FC0335",
+       10097,
+       11568
+      ],
+      [
+       "FC0334",
+       11568,
+       12998
+      ],
+      [
+       "FC0328",
+       12998,
+       14542
+      ],
+      [
+       "FC0255",
+       14542,
+       16210
+      ],
+      [
+       "FC0254",
+       16210,
+       17628
+      ],
+      [
+       "HOME",
+       17628,
+       18508
+      ]
+     ]
+    },
+    {
+     "robot": "S152-R02",
+     "robot_id": "0001a280-c7e7-74cb-b8dd-808b7f303734",
+     "assigned": 11,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2037,
+     "robot_ct": 16577.0,
+     "end": 16577,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0251",
+       0,
+       1995
+      ],
+      [
+       "FC0325",
+       1995,
+       3595
+      ],
+      [
+       "FC0341",
+       3595,
+       5035
+      ],
+      [
+       "FC0342",
+       5035,
+       6483
+      ],
+      [
+       "FC0343",
+       6483,
+       7842
+      ],
+      [
+       "FC0344",
+       7842,
+       9202
+      ],
+      [
+       "FC0324",
+       9202,
+       10528
+      ],
+      [
+       "FC0269",
+       10528,
+       11905
+      ],
+      [
+       "FC0267",
+       11905,
+       13258
+      ],
+      [
+       "FC0268",
+       13258,
+       14623
+      ],
+      [
+       "FC0266",
+       14623,
+       15977
+      ],
+      [
+       "HOME",
+       15977,
+       16577
+      ]
+     ]
+    },
+    {
+     "robot": "S152-R03",
+     "robot_id": "0001a280-c7ec-753a-86a8-43644c1354cc",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2334,
+     "robot_ct": 18992.0,
+     "end": 18992,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0004",
+       0,
+       1922
+      ],
+      [
+       "FC0003",
+       1922,
+       3290
+      ],
+      [
+       "FF0512",
+       3290,
+       4802
+      ],
+      [
+       "FF0516",
+       4802,
+       6167
+      ],
+      [
+       "FC0002",
+       6167,
+       7867
+      ],
+      [
+       "FC0001",
+       7867,
+       9235
+      ],
+      [
+       "FF0505",
+       9235,
+       10957
+      ],
+      [
+       "FF0504",
+       10957,
+       12277
+      ],
+      [
+       "FC0059",
+       12277,
+       13957
+      ],
+      [
+       "FC0061",
+       13957,
+       15343
+      ],
+      [
+       "FC0376",
+       15343,
+       16717
+      ],
+      [
+       "FC0060",
+       16717,
+       18093
+      ],
+      [
+       "HOME",
+       18093,
+       18992
+      ]
+     ]
+    },
+    {
+     "robot": "S152-R04",
+     "robot_id": "0001a280-c7f0-7282-a0d1-0ecfe7769ef9",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2317,
+     "robot_ct": 18870.0,
+     "end": 18870,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0064",
+       0,
+       2128
+      ],
+      [
+       "FC0375",
+       2128,
+       3468
+      ],
+      [
+       "FC0062",
+       3468,
+       4803
+      ],
+      [
+       "FC0063",
+       4803,
+       6192
+      ],
+      [
+       "FF0419",
+       6192,
+       7880
+      ],
+      [
+       "FF0420",
+       7880,
+       9207
+      ],
+      [
+       "FC0027",
+       9207,
+       10875
+      ],
+      [
+       "FC0028",
+       10875,
+       12250
+      ],
+      [
+       "FF0431",
+       12250,
+       13818
+      ],
+      [
+       "FF0434",
+       13818,
+       15228
+      ],
+      [
+       "FC0029",
+       15228,
+       16742
+      ],
+      [
+       "FC0030",
+       16742,
+       18110
+      ],
+      [
+       "HOME",
+       18110,
+       18870
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 47,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 47,
+   "replayed": 47,
+   "no_motion": [],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "76e145830d0251495382bba7ac7329d5cb59cadecf8e7f79349f4cc3a75a3532",
+    "robots": "8015dcf051457bcf92c97ae1fa3fbf1e769f2556d427001df4b020e6cb83c21b",
+    "targets": "4ccd65583a0ccdafded28553433c7dde10ec79425820d5a1aec314e6185481bf",
+    "robot-assignments": "f4fe941c84ea5c3482b7878545e0a29b7b887bf6cde7989faa4b44d7931b3fed",
+    "result": "e7f48226e5a5b89bb93fbe4029d92c9bec8848c50abe8de076504db5aa6dec73"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_153",
+   "station_ct": 23558,
+   "robots": [
+    {
+     "robot": "S153-R01",
+     "robot_id": "0001a280-c7f6-7e12-a6a5-55fa08d5af2c",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2498,
+     "robot_ct": 20442.0,
+     "end": 20442,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0345",
+       0,
+       2040
+      ],
+      [
+       "FC0346",
+       2040,
+       3667
+      ],
+      [
+       "FC0347",
+       3667,
+       5227
+      ],
+      [
+       "FC0348",
+       5227,
+       6763
+      ],
+      [
+       "FC0349",
+       6763,
+       8445
+      ],
+      [
+       "FC0350",
+       8445,
+       10132
+      ],
+      [
+       "FC0351",
+       10132,
+       11667
+      ],
+      [
+       "FC0352",
+       11667,
+       13202
+      ],
+      [
+       "FC0353",
+       13202,
+       14737
+      ],
+      [
+       "FC0354",
+       14737,
+       16258
+      ],
+      [
+       "FC0355",
+       16258,
+       17798
+      ],
+      [
+       "FC0356",
+       17798,
+       19375
+      ],
+      [
+       "HOME",
+       19375,
+       20442
+      ]
+     ]
+    },
+    {
+     "robot": "S153-R02",
+     "robot_id": "0001a280-c7fa-78e3-85ee-e6c4a20cca0c",
+     "assigned": 9,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 1899,
+     "robot_ct": 15552.0,
+     "end": 15552,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0357",
+       0,
+       2455
+      ],
+      [
+       "FC0358",
+       2455,
+       4058
+      ],
+      [
+       "FC0359",
+       4058,
+       5632
+      ],
+      [
+       "FC0360",
+       5632,
+       7170
+      ],
+      [
+       "FC0361",
+       7170,
+       8737
+      ],
+      [
+       "FC0362",
+       8737,
+       10233
+      ],
+      [
+       "FC0363",
+       10233,
+       11770
+      ],
+      [
+       "FC0364",
+       11770,
+       13335
+      ],
+      [
+       "FC0365",
+       13335,
+       14983
+      ],
+      [
+       "HOME",
+       14983,
+       15552
+      ]
+     ]
+    },
+    {
+     "robot": "S153-R05",
+     "robot_id": "0001a280-c7ff-71ff-85c2-d9bf6a721800",
+     "assigned": 13,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2886,
+     "robot_ct": 23558.0,
+     "end": 23558,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FF0541",
+       0,
+       3422
+      ],
+      [
+       "FF0514",
+       3422,
+       6472
+      ],
+      [
+       "FC0016",
+       6472,
+       8023
+      ],
+      [
+       "FC0020",
+       8023,
+       9598
+      ],
+      [
+       "FC0007",
+       9598,
+       11128
+      ],
+      [
+       "FC0008",
+       11128,
+       12803
+      ],
+      [
+       "FC0009",
+       12803,
+       14218
+      ],
+      [
+       "FC0010",
+       14218,
+       15583
+      ],
+      [
+       "FC0011",
+       15583,
+       16922
+      ],
+      [
+       "FC0012",
+       16922,
+       18367
+      ],
+      [
+       "FC0013",
+       18367,
+       19722
+      ],
+      [
+       "FC0053",
+       19722,
+       21270
+      ],
+      [
+       "FC0091",
+       21270,
+       22788
+      ],
+      [
+       "HOME",
+       22788,
+       23558
+      ]
+     ]
+    },
+    {
+     "robot": "S153-R06",
+     "robot_id": "0001a280-c803-7b1c-a334-775c15341ffa",
+     "assigned": 3,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 1353,
+     "robot_ct": 11167.0,
+     "end": 11167,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0033",
+       0,
+       2243
+      ],
+      [
+       "FF0437",
+       2243,
+       4047
+      ],
+      [
+       "FF0539",
+       4047,
+       8418
+      ],
+      [
+       "HOME",
+       8418,
+       11167
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 37,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 37,
+   "replayed": 37,
+   "no_motion": [],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "b82575e4de01f6aa68d3429bb73501c55c119f64844c12425c3003f2105dd6b9",
+    "robots": "a7ffb73030f0c91356fd0a318678a451a21ac639b6219b93d12eeb4fed265a11",
+    "targets": "fefd65b428bc029e4e3478668bac416fe4b91b7d90949f2efb71faf4b89b50ce",
+    "robot-assignments": "fbb076fb4a5d51e54fc0a5b6be442aec4bfc753d22ab3bc5dba8ca6104fc5d74",
+    "result": "c603015b1c4fbb3173c7ef0b819a012b5fae97c2178020430dad8b350d66a3cf"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_154",
+   "station_ct": 9935,
+   "robots": [
+    {
+     "robot": "S154-R02",
+     "robot_id": "0001a280-c80e-753c-9a4b-93654c552086",
+     "assigned": 4,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 1208,
+     "robot_ct": 9935.0,
+     "end": 9935,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0177",
+       0,
+       2897
+      ],
+      [
+       "FC0210",
+       2897,
+       4825
+      ],
+      [
+       "FC0202",
+       4825,
+       6280
+      ],
+      [
+       "FC0206",
+       6280,
+       7947
+      ],
+      [
+       "HOME",
+       7947,
+       9935
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 12,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [
+     "FC0164",
+     "FC0160",
+     "FC0165",
+     "FC0135",
+     "FC0229",
+     "FC0228",
+     "FC0111"
+    ],
+    "restored_offsets": [
+     "FC0177"
+    ],
+    "changed_existing_offsets": []
+   },
+   "assigned": 5,
+   "replayed": 4,
+   "no_motion": [
+    "S154-R01"
+   ],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "bb681a48468b78b04ef649eb34f7277b440e37d8d85bd6879cd91322038adc7b",
+    "robots": "2594e461aba2c45a4fac4184eeaef0df2ce5174ef8db4c958566f2e51ced50e8",
+    "targets": "0eef91ca941519506611603b4c6da19781be095da7c39c0235349052a9bf324a",
+    "robot-assignments": "2bb469ab1ab484558cb2fab43da863a5e89e0a3a6c23c9dfc2457d57a332bd30",
+    "result": "e2438b5d2b9e87c4d992ab625f80acf93d1fb3d3a289ea5ac9052adf01d90abd"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_155",
+   "station_ct": 22777,
+   "robots": [
+    {
+     "robot": "S155-R02",
+     "robot_id": "0001a280-c819-7144-90e0-8ac0271fdbcb",
+     "assigned": 14,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2790,
+     "robot_ct": 22777.0,
+     "end": 22777,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0286",
+       0,
+       2675
+      ],
+      [
+       "FC0389",
+       2675,
+       4098
+      ],
+      [
+       "FC0322",
+       4098,
+       5452
+      ],
+      [
+       "FC0203",
+       5452,
+       8025
+      ],
+      [
+       "FC0191",
+       8025,
+       9483
+      ],
+      [
+       "FC0185",
+       9483,
+       10912
+      ],
+      [
+       "FC0184",
+       10912,
+       12238
+      ],
+      [
+       "FC0182",
+       12238,
+       13623
+      ],
+      [
+       "FC0186",
+       13623,
+       15030
+      ],
+      [
+       "FC0188",
+       15030,
+       16365
+      ],
+      [
+       "FC0187",
+       16365,
+       17675
+      ],
+      [
+       "FC0189",
+       17675,
+       19015
+      ],
+      [
+       "FC0192",
+       19015,
+       20323
+      ],
+      [
+       "FC0190",
+       20323,
+       21660
+      ],
+      [
+       "HOME",
+       21660,
+       22777
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 37,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 37,
+   "replayed": 14,
+   "no_motion": [
+    "S155-R01",
+    "S155-R05",
+    "S155-R06"
+   ],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "41d87a337ca5c0ffdc77e7d609025bf9d4b36072a3433300ad418b4fc17339d0",
+    "robots": "b85c39687dd2336dd2a63e6145573f88e7a511326c73f617db9328523822ecb6",
+    "targets": "f7e86c8fac5cd766958aaad7879ec5fc4068176899178933fff3ee17643cc4e9",
+    "robot-assignments": "8535e385640435034f72c8db6d6166f71850b2c5d602a5604aadfb15961050f7",
+    "result": "59ec533020fcb1176e3b531aaea572e24cdbfb50e27197ba2dbb89b9fe52b738"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_156",
+   "station_ct": 19427,
+   "robots": [
+    {
+     "robot": "S156-R03",
+     "robot_id": "0001a280-c82d-7563-a18c-a3fb56ed9af9",
+     "assigned": 10,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2271,
+     "robot_ct": 18642.0,
+     "end": 18642,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0219",
+       0,
+       2372
+      ],
+      [
+       "FC0221",
+       2372,
+       3830
+      ],
+      [
+       "FC0222",
+       3830,
+       5298
+      ],
+      [
+       "FC0220",
+       5298,
+       6757
+      ],
+      [
+       "FC0166",
+       6757,
+       9420
+      ],
+      [
+       "FC0167",
+       9420,
+       11037
+      ],
+      [
+       "FC0168",
+       11037,
+       12622
+      ],
+      [
+       "FC0142",
+       12622,
+       14737
+      ],
+      [
+       "FC0388",
+       14737,
+       16217
+      ],
+      [
+       "FC0139",
+       16217,
+       17633
+      ],
+      [
+       "HOME",
+       17633,
+       18642
+      ]
+     ]
+    },
+    {
+     "robot": "S156-R04",
+     "robot_id": "0001a280-c832-72fb-a6e2-3dce1c648a78",
+     "assigned": 10,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2266,
+     "robot_ct": 18602.0,
+     "end": 18602,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0209",
+       0,
+       2457
+      ],
+      [
+       "FC0208",
+       2457,
+       4042
+      ],
+      [
+       "FC0207",
+       4042,
+       5665
+      ],
+      [
+       "FC0213",
+       5665,
+       8205
+      ],
+      [
+       "FC0215",
+       8205,
+       9615
+      ],
+      [
+       "FC0216",
+       9615,
+       11053
+      ],
+      [
+       "FC0214",
+       11053,
+       12468
+      ],
+      [
+       "FC0183",
+       12468,
+       14980
+      ],
+      [
+       "FC0385",
+       14980,
+       16448
+      ],
+      [
+       "FC0180",
+       16448,
+       17860
+      ],
+      [
+       "HOME",
+       17860,
+       18602
+      ]
+     ]
+    },
+    {
+     "robot": "S156-R05",
+     "robot_id": "0001a280-c836-7fe6-8805-8f1c5b21c840",
+     "assigned": 11,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2384,
+     "robot_ct": 19427.0,
+     "end": 19427,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0138",
+       0,
+       2168
+      ],
+      [
+       "FC0131",
+       2168,
+       3553
+      ],
+      [
+       "FC0113",
+       3553,
+       5208
+      ],
+      [
+       "FC0230",
+       5208,
+       6625
+      ],
+      [
+       "FC0093",
+       6625,
+       8220
+      ],
+      [
+       "FF0483",
+       8220,
+       10382
+      ],
+      [
+       "FF0482",
+       10382,
+       11843
+      ],
+      [
+       "FF0478",
+       11843,
+       13275
+      ],
+      [
+       "FF0479",
+       13275,
+       14805
+      ],
+      [
+       "FF0484",
+       14805,
+       16480
+      ],
+      [
+       "FF0485",
+       16480,
+       18013
+      ],
+      [
+       "HOME",
+       18013,
+       19427
+      ]
+     ]
+    },
+    {
+     "robot": "S156-R06",
+     "robot_id": "0001a280-c83a-7a25-b4cf-b87f5016e9a9",
+     "assigned": 11,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2335,
+     "robot_ct": 19035.0,
+     "end": 19035,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0181",
+       0,
+       2182
+      ],
+      [
+       "FC0173",
+       2182,
+       3668
+      ],
+      [
+       "FC0227",
+       3668,
+       5290
+      ],
+      [
+       "FC0098",
+       5290,
+       6652
+      ],
+      [
+       "FC0094",
+       6652,
+       8190
+      ],
+      [
+       "FF0407",
+       8190,
+       10378
+      ],
+      [
+       "FF0408",
+       10378,
+       11860
+      ],
+      [
+       "FF0409",
+       11860,
+       13330
+      ],
+      [
+       "FF0410",
+       13330,
+       14815
+      ],
+      [
+       "FF0406",
+       14815,
+       16228
+      ],
+      [
+       "FF0405",
+       16228,
+       17733
+      ],
+      [
+       "HOME",
+       17733,
+       19035
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 42,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 42,
+   "replayed": 42,
+   "no_motion": [],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "f576528190b8bf08fcb2cdf77c3d5746d6be69e2a5837da9df1d03a769a80d18",
+    "robots": "e48acca0d2424f5b8c216c93ce28c3d3edee9382544765943b989489b25dd8ca",
+    "targets": "40c87c20afed485d8c560d7d2fb6cb87491a813eeced005340870281264e63a7",
+    "robot-assignments": "ea9f5b41c43ac3593bf4b56dec5c5a4dc0de2eb257b1f06302a601864ea49774",
+    "result": "5ca57c55da46c9e1b95ba5e8491a48ed3275166b321e5922937048d337595447"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_157",
+   "station_ct": 27635,
+   "robots": [
+    {
+     "robot": "S157-R05",
+     "robot_id": "0001a280-c841-7214-9293-fb3ff19a0823",
+     "assigned": 14,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 3307,
+     "robot_ct": 27003.0,
+     "end": 27003,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FF0520",
+       0,
+       2243
+      ],
+      [
+       "FC0119",
+       2243,
+       3855
+      ],
+      [
+       "FC0117",
+       3855,
+       5268
+      ],
+      [
+       "FC0118",
+       5268,
+       6708
+      ],
+      [
+       "FC0120",
+       6708,
+       8165
+      ],
+      [
+       "FC0128",
+       8165,
+       12070
+      ],
+      [
+       "FC0127",
+       12070,
+       13517
+      ],
+      [
+       "FC0112",
+       13517,
+       15058
+      ],
+      [
+       "FC0095",
+       15058,
+       16523
+      ],
+      [
+       "FC0114",
+       16523,
+       17988
+      ],
+      [
+       "FC0116",
+       17988,
+       19433
+      ],
+      [
+       "FC0115",
+       19433,
+       20890
+      ],
+      [
+       "FC0124",
+       20890,
+       23048
+      ],
+      [
+       "FC0125",
+       23048,
+       24495
+      ],
+      [
+       "HOME",
+       24495,
+       27003
+      ]
+     ]
+    },
+    {
+     "robot": "S157-R06",
+     "robot_id": "0001a280-c845-73b5-8c30-12c45f56be6d",
+     "assigned": 14,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 3363,
+     "robot_ct": 27635.0,
+     "end": 27635,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FF0435",
+       0,
+       2468
+      ],
+      [
+       "FC0104",
+       2468,
+       4120
+      ],
+      [
+       "FC0102",
+       4120,
+       5568
+      ],
+      [
+       "FC0103",
+       5568,
+       6995
+      ],
+      [
+       "FC0105",
+       6995,
+       8420
+      ],
+      [
+       "FC0170",
+       8420,
+       11290
+      ],
+      [
+       "FC0169",
+       11290,
+       12747
+      ],
+      [
+       "FC0097",
+       12747,
+       14222
+      ],
+      [
+       "FC0096",
+       14222,
+       15657
+      ],
+      [
+       "FC0099",
+       15657,
+       17090
+      ],
+      [
+       "FC0101",
+       17090,
+       18532
+      ],
+      [
+       "FC0100",
+       18532,
+       21265
+      ],
+      [
+       "FC0109",
+       21265,
+       24677
+      ],
+      [
+       "FC0110",
+       24677,
+       26123
+      ],
+      [
+       "HOME",
+       26123,
+       27635
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 28,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [
+     "FC0115",
+     "FC0100"
+    ],
+    "changed_existing_offsets": []
+   },
+   "assigned": 28,
+   "replayed": 28,
+   "no_motion": [],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "3e6870ac70afad27ad6285f2c34999cef9c1b454dfe5e914cb870102a2e196e9",
+    "robots": "9c8be17d5358279f593a6c71356da772ac1e2ec9fa77f60b50ba6d7efaa7fdbb",
+    "targets": "a262d07182ca2f14658be898c351a37be83a8625fec1ef1e3b73a075316b3d4e",
+    "robot-assignments": "c0bfeb85334e5cd2ec6f646d336d5da3d2b2e0e9665439760eeacc22f99c6b25",
+    "result": "8a6b9b6a5088ecdf731e762a8b110e8ee9b44df336bff382c03f63b2ed5e3756"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_158",
+   "station_ct": 23843,
+   "robots": [
+    {
+     "robot": "S158-R03",
+     "robot_id": "0001a280-c84d-7557-baf9-86b0f27b77f2",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2904,
+     "robot_ct": 23702.0,
+     "end": 23702,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0159",
+       0,
+       2762
+      ],
+      [
+       "FC0158",
+       2762,
+       4220
+      ],
+      [
+       "FC0157",
+       4220,
+       5765
+      ],
+      [
+       "FC0156",
+       5765,
+       7172
+      ],
+      [
+       "FC0153",
+       7172,
+       8750
+      ],
+      [
+       "FC0152",
+       8750,
+       10217
+      ],
+      [
+       "FC0333",
+       10217,
+       13367
+      ],
+      [
+       "FC0332",
+       13367,
+       14797
+      ],
+      [
+       "FC0331",
+       14797,
+       16247
+      ],
+      [
+       "FC0327",
+       16247,
+       17668
+      ],
+      [
+       "FC0253",
+       17668,
+       19088
+      ],
+      [
+       "FC0252",
+       19088,
+       20417
+      ],
+      [
+       "HOME",
+       20417,
+       23702
+      ]
+     ]
+    },
+    {
+     "robot": "S158-R04",
+     "robot_id": "0001a280-c851-7eee-ba7f-b307b4dcfe3a",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2908,
+     "robot_ct": 23843.0,
+     "end": 23843,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0204",
+       0,
+       2517
+      ],
+      [
+       "FC0198",
+       2517,
+       4198
+      ],
+      [
+       "FC0197",
+       4198,
+       5887
+      ],
+      [
+       "FC0196",
+       5887,
+       7598
+      ],
+      [
+       "FC0386",
+       7598,
+       9662
+      ],
+      [
+       "FC0172",
+       9662,
+       11335
+      ],
+      [
+       "FC0171",
+       11335,
+       12992
+      ],
+      [
+       "FC0178",
+       12992,
+       15492
+      ],
+      [
+       "FC0174",
+       15492,
+       17282
+      ],
+      [
+       "FC0175",
+       17282,
+       18820
+      ],
+      [
+       "FC0176",
+       18820,
+       20358
+      ],
+      [
+       "FC0179",
+       20358,
+       22532
+      ],
+      [
+       "HOME",
+       22532,
+       23843
+      ]
+     ]
+    },
+    {
+     "robot": "S158-R06",
+     "robot_id": "0001a280-c85a-725c-80c4-92672314509e",
+     "assigned": 9,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2572,
+     "robot_ct": 21125.0,
+     "end": 21125,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FF0412",
+       0,
+       3065
+      ],
+      [
+       "FF0411",
+       3065,
+       4865
+      ],
+      [
+       "FF0424",
+       4865,
+       7968
+      ],
+      [
+       "FF0447",
+       7968,
+       10163
+      ],
+      [
+       "FF0444",
+       10163,
+       12157
+      ],
+      [
+       "FF0445",
+       12157,
+       13882
+      ],
+      [
+       "FF0446",
+       13882,
+       15668
+      ],
+      [
+       "FF0443",
+       15668,
+       17528
+      ],
+      [
+       "FF0543",
+       17528,
+       19878
+      ],
+      [
+       "HOME",
+       19878,
+       21125
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 44,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 44,
+   "replayed": 33,
+   "no_motion": [
+    "S158-R05"
+   ],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "c61b1db2b84644e9f83ea2e40a98ffd489c947b0fcf86932bfcb2b2623262359",
+    "robots": "653c1c379db751c716376bc9ec7b04eaefedd09ac237e38af9389bc38706158c",
+    "targets": "536fc2bb46986a3dc8b14d6283558ccf1b2a53b106461ec3c42901ddb1d81950",
+    "robot-assignments": "8cf7acad07f1e9fb3a51a27bf1940b9dc457328ed02427a22202eb2b215232f2",
+    "result": "8d0d2ed320628ab1d37a9fa2018b23fd98c9b275e2247591100c61bda44f3382"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_159",
+   "station_ct": 16523,
+   "robots": [
+    {
+     "robot": "S159-R01",
+     "robot_id": "0001a280-c861-7b44-864c-24935438b349",
+     "assigned": 6,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 1279,
+     "robot_ct": 10430.0,
+     "end": 10430,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0121",
+       0,
+       2023
+      ],
+      [
+       "FC0122",
+       2023,
+       2988
+      ],
+      [
+       "FC0123",
+       2988,
+       3952
+      ],
+      [
+       "FC0218",
+       3952,
+       5595
+      ],
+      [
+       "FC0217",
+       5595,
+       6587
+      ],
+      [
+       "FC0163",
+       6587,
+       9168
+      ],
+      [
+       "HOME",
+       9168,
+       10430
+      ]
+     ]
+    },
+    {
+     "robot": "S159-R02",
+     "robot_id": "0001a280-c865-7668-8675-bf3d30155512",
+     "assigned": 6,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 1392,
+     "robot_ct": 11362.0,
+     "end": 11362,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0211",
+       0,
+       2212
+      ],
+      [
+       "FC0212",
+       2212,
+       3202
+      ],
+      [
+       "FC0205",
+       3202,
+       5832
+      ],
+      [
+       "FC0108",
+       5832,
+       7837
+      ],
+      [
+       "FC0107",
+       7837,
+       8802
+      ],
+      [
+       "FC0106",
+       8802,
+       9777
+      ],
+      [
+       "HOME",
+       9777,
+       11362
+      ]
+     ]
+    },
+    {
+     "robot": "S159-R04",
+     "robot_id": "0001a280-c86a-772f-882d-40931a0c904d",
+     "assigned": 10,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2027,
+     "robot_ct": 16523.0,
+     "end": 16523,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0041",
+       0,
+       2033
+      ],
+      [
+       "FC0045",
+       2033,
+       3667
+      ],
+      [
+       "FC0037",
+       3667,
+       5220
+      ],
+      [
+       "FC0038",
+       5220,
+       6655
+      ],
+      [
+       "FC0039",
+       6655,
+       8008
+      ],
+      [
+       "FC0065",
+       8008,
+       10018
+      ],
+      [
+       "FC0090",
+       10018,
+       11563
+      ],
+      [
+       "FC0036",
+       11563,
+       12922
+      ],
+      [
+       "FC0035",
+       12922,
+       14307
+      ],
+      [
+       "FC0034",
+       14307,
+       15733
+      ],
+      [
+       "HOME",
+       15733,
+       16523
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 22,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 22,
+   "replayed": 22,
+   "no_motion": [],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "82b04146d518c44cb9102a98ac8789de42631749b4ea287a41765936e894500b",
+    "robots": "875963f98be9bf1824e6de303f7bfbdaf1257f362c5efb684750106148266506",
+    "targets": "7cc0ecc96ec411e4065c3410c1d3459b9c14419ca14f0f87751dd389b58a6d3c",
+    "robot-assignments": "1d9935ab23cd3bb8b14723aca77e2b50b489332c33cdefcca5dd983ae06531af",
+    "result": "b3ca03741434727c43f2054c2c578f2e3e534b61f99f1f5d8d57f17144891817"
+   }
+  },
+  {
+   "spec": "HEV LHD",
+   "station": "station_160",
+   "station_ct": 24050,
+   "robots": [
+    {
+     "robot": "S160-R03",
+     "robot_id": "0001a280-c872-7589-88c3-21e484c3145b",
+     "assigned": 12,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2855,
+     "robot_ct": 23380.0,
+     "end": 23380,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FC0162",
+       0,
+       2590
+      ],
+      [
+       "FC0155",
+       2590,
+       4395
+      ],
+      [
+       "FC0154",
+       4395,
+       6123
+      ],
+      [
+       "FC0151",
+       6123,
+       7787
+      ],
+      [
+       "FC0387",
+       7787,
+       9763
+      ],
+      [
+       "FC0130",
+       9763,
+       11475
+      ],
+      [
+       "FC0129",
+       11475,
+       13133
+      ],
+      [
+       "FC0136",
+       13133,
+       15928
+      ],
+      [
+       "FC0132",
+       15928,
+       17433
+      ],
+      [
+       "FC0133",
+       17433,
+       18883
+      ],
+      [
+       "FC0134",
+       18883,
+       20333
+      ],
+      [
+       "FC0137",
+       20333,
+       22097
+      ],
+      [
+       "HOME",
+       22097,
+       23380
+      ]
+     ]
+    },
+    {
+     "robot": "S160-R05",
+     "robot_id": "0001a280-c87a-794b-bf37-def3efb3ff97",
+     "assigned": 10,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2928,
+     "robot_ct": 24050.0,
+     "end": 24050,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FF0481",
+       0,
+       3588
+      ],
+      [
+       "FF0480",
+       3588,
+       5432
+      ],
+      [
+       "FF0496",
+       5432,
+       8595
+      ],
+      [
+       "FF0492",
+       8595,
+       10453
+      ],
+      [
+       "FF0491",
+       10453,
+       12558
+      ],
+      [
+       "FF0490",
+       12558,
+       14305
+      ],
+      [
+       "FF0495",
+       14305,
+       16108
+      ],
+      [
+       "FF0494",
+       16108,
+       18003
+      ],
+      [
+       "FF0493",
+       18003,
+       19895
+      ],
+      [
+       "FF0548",
+       19895,
+       22345
+      ],
+      [
+       "HOME",
+       22345,
+       24050
+      ]
+     ]
+    },
+    {
+     "robot": "S160-R06",
+     "robot_id": "0001a280-c87e-710f-b5a6-631f5d0d0ed0",
+     "assigned": 11,
+     "waypoints_different_from_aa_offset": [],
+     "samples": 2382,
+     "robot_ct": 19408.0,
+     "end": 19408,
+     "goal_ranges": [
+      [
+       "HOME",
+       0,
+       0
+      ],
+      [
+       "FF0433",
+       0,
+       2095
+      ],
+      [
+       "FC0073",
+       2095,
+       4497
+      ],
+      [
+       "FC0377",
+       4497,
+       6280
+      ],
+      [
+       "FC0067",
+       6280,
+       7768
+      ],
+      [
+       "FC0070",
+       7768,
+       9148
+      ],
+      [
+       "FC0069",
+       9148,
+       10580
+      ],
+      [
+       "FC0378",
+       10580,
+       11925
+      ],
+      [
+       "FC0068",
+       11925,
+       13308
+      ],
+      [
+       "FC0066",
+       13308,
+       15170
+      ],
+      [
+       "FC0074",
+       15170,
+       16615
+      ],
+      [
+       "FC0383",
+       16615,
+       17993
+      ],
+      [
+       "HOME",
+       17993,
+       19408
+      ]
+     ]
+    }
+   ],
+   "original_assigned": 45,
+   "clone": {
+    "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "omitted": [],
+    "restored_offsets": [],
+    "changed_existing_offsets": []
+   },
+   "assigned": 45,
+   "replayed": 33,
+   "no_motion": [
+    "S160-R04"
+   ],
+   "checked": [
+    "result",
+    "stations",
+    "robots",
+    "robot-assignments",
+    "targets",
+    "summary",
+    "source-aa"
+   ],
+   "hashes": {
+    "source-aa": "87247145604aeaaf85852a79e7e82bb4ab205bcd513ab408df3e59ea5b2ec238",
+    "robots": "d1a62b456cd929d29d2cb050e5601eda77283c028ed9652d956b3c57be63818c",
+    "targets": "54d8588c6c6e26fe2717b19fb8c679adbd89bc474d1f2f73a81337bcce70e8de",
+    "robot-assignments": "32f7cff4d7a54a74febd3c01f9ffdd0cf3fd9161e660380e9b109b9408fd716a",
+    "result": "9fdb9e6d0ba73f4165722f45ba9eae80b8a0a2c43ea5d78530fe630c93a6d375"
+   }
+  }
+ ]
+}

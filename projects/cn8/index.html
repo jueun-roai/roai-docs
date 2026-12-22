@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CN8 이관 결과와 검증 자료 | ROAI</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fff;--bg:#f2f5f7;--ink:#152f44;--secondary:#465e6b;--line:#d9e2e8;--link:#075b98;--accent:#04685e}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+main{max-width:900px;margin:0 auto;background:var(--paper);padding:clamp(24px,6vw,64px);border-top:5px solid var(--accent)}
+p,h1,h2,h3,ul{margin:0}
+header{padding-bottom:26px}
+.byline{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--secondary)}
+.byline b{letter-spacing:.08em;color:var(--accent)}
+h1{margin:21px 0 10px;font-size:clamp(1.72rem,4.5vw,2.35rem);line-height:1.24;letter-spacing:-.045em}
+header p{font-size:1.08rem;line-height:1.75}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:#9cbacf}
+a:hover{text-decoration-color:currentColor}
+a:focus-visible{outline:3px solid #db8700;outline-offset:4px;border-radius:2px}
+section{margin-top:10px}
+section+section{margin-top:38px}
+h2{font-size:1rem;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:9px}
+ul{list-style:none;padding:0}
+li{border-bottom:1px solid var(--line);padding:17px 0 18px}
+h3{font-size:1.17rem;line-height:1.48;letter-spacing:-.018em}
+h3 a{text-decoration:none}
+h3 a:after{content:" →";font-weight:400}
+h3 a:hover{text-decoration:underline}
+li p{margin-top:4px;color:var(--secondary)}
+.links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.95rem;margin-top:8px}
+footer{margin-top:34px;color:var(--secondary);font-size:.9rem}
+footer p{margin-top:8px}
+@media(min-width:940px){main{margin:32px auto 70px;box-shadow:0 4px 25px #193b5210}}
+@media print{main{padding:0}body{background:white}li{break-inside:avoid}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="byline"><b>ROAI / CN8</b><time datetime="2026-12-22">2026년 12월 22일 기준</time></div>
+<h1>CN8 이관 결과와 검증 자료</h1>
+<p>Workspace prod 26의 수동 AA를 Console dev 158로 옮겨 TM을 다시 계산했습니다. Console prod 139로 이관한 뒤 4개 spec을 대조한 결과, <strong>AA 1,222건의 robot 배정과 작업 순서가 모두 일치했습니다.</strong></p>
+</header>
+<section>
+<h2>이관 결과</h2>
+<ul>
+<li>
+<h3><a href="console-139/CN8-Console-139-verification.html">Console prod 139 최종 검증</a></h3>
+<p>Console dev 158과 spec별 TM 결과, AA 배정, Pose Finder 상세 각도를 대조한 화면입니다.</p>
+<div class="links"><a href="console-139/CN8-Console-139-verification.pdf">검증 보고서 PDF</a><a href="history/index.html">이관 일정과 Linear 작업 기록</a></div>
+</li>
+<li>
+<h3><a href="migration/CN8-AA.html">Workspace prod 26과 Console dev 158 비교</a></h3>
+<p>기존 AA의 pose를 TM으로 재현한 결과는 일치 1,094건, 차이 72건, 판정 보류 56건입니다. 위에서 확인한 배정과 순서에 더해 Offset 거리, 6축 관절각, tool 값까지 비교합니다.</p>
+<div class="links"><a href="migration/CN8-AA.html#report1">Factory 구성</a><a href="migration/CN8-AA.html#report1-3d">복원 전후 3D</a><a href="migration/CN8-AA.html#report3">TM 재계산과 AA 비교</a><a href="migration/CN8-AA.html#offset-44">Offset 44건의 손목 pose</a></div>
+</li>
+</ul>
+</section>
+<section>
+<h2>시점별 조사와 실험</h2>
+<ul>
+<li><h3><a href="migration/CN8-TM.html">12월 22일 오전의 TM 판정 비교</a></h3><p>10시 05분에 조회한 target별 status와 후보 robot 목록입니다. 13시 38분 검증을 마치기 전의 기록입니다.</p></li>
+<li><h3><a href="robot-models/HS165-data-guide.html">12월 21일 현대 robot의 모델 기준</a></h3><p>HS165-02의 표시와 계산에 쓰는 데이터를 구분하고 <a href="robot-models/Hyundai-HS165-J2-inquiry.html">4개 모델의 URDF와 TM 결과</a>를 비교합니다.</p></li>
+<li><h3><a href="stand/index.html">12월 20일 SFF-002 복원 검증</a></h3><p>8개 station에서 stand와 facility를 분리한 뒤 robot 31대의 pose와 접촉 여부를 확인했습니다.</p></li>
+<li><h3><a href="motion-planner/index.html">12월 18일 Motion Planner 실험</a></h3><p>Console dev 158의 수동 AA 순서에 따라 <a href="motion-planner/replay/index.html">robot별 경로를 3D로 재생</a>합니다. MP는 운영 이관에서 제외했습니다.</p></li>
+<li><h3><a href="tm-cases/index.html">11월 9~10일 TM 사례 20건</a></h3><p>형상, robot 기준, pose 표시와 저장 상태를 당시 화면과 함께 살펴봅니다. Console 반영 상태는 조사 당시 기준입니다.</p></li>
+</ul>
+</section>
+<footer>
+<b>온라인 원문</b>
+<div class="links"><a href="https://cn8-migration-guide-1222.je-park977258.chatgpt.site/">CN8 이관 결과 비교 ↗</a><a href="https://cn8-tm-cases.je-park977258.chatgpt.site/">CN8 TM 사례와 Console 반영 ↗</a></div>
+<p>문서와 3D 자료는 이 폴더에서 열립니다. Sites와 사내 서비스 링크에는 각 서비스의 접근 권한이 필요합니다.</p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-18T09:13:42+09:00",
+  "spec": "0001a281-c794-7882-be5c-61073832959c",
+  "experiment": "0001a286-4eb0-70ec-8fe5-53744cf5236b",
+  "operation": "0001a286-7f21-7927-8d5e-bd8ae18705c0",
+  "stations": 9,
+  "robots": 25,
+  "targets": 260,
+  "samples": 58768,
+  "excluded": [
+    "S154-R01",
+    "S155-R01",
+    "S155-R05",
+    "S155-R06",
+    "S158-R05",
+    "S160-R04"
+  ],
+  "readback": true,
+  "ready": true,
+  "ui": {
+    "checked": "2026-12-18T10:00:20+09:00",
+    "service": "Console dev 158",
+    "spec": "Full HEV LHD",
+    "station": "station_152",
+    "robots": 4,
+    "slider_ms": [
+      0,
+      181.4,
+      18992
+    ],
+    "screenshot": "pilot.png"
+  }
+}

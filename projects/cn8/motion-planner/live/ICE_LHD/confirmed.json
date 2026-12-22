@@ -1,0 +1,19 @@
+{
+ "checked": "2026-12-18T12:39:58+09:00",
+ "spec": "0001a281-c7a0-7a48-81a4-a39db8d5ec51",
+ "experiment": "0001a286-4eb0-70ec-8fe5-53744cf5236b",
+ "operation": "0001a287-3c0f-742b-a693-f1d362395234",
+ "stations": 9,
+ "robots": 25,
+ "targets": 248,
+ "samples": 56725,
+ "excluded": [
+  "S154-R01",
+  "S155-R01",
+  "S155-R05",
+  "S155-R06",
+  "S158-R05",
+  "S160-R04"
+ ],
+ "readback": true
+}

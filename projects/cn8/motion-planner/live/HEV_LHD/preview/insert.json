@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-18T09:13:26+09:00",
+
+  "env": "Console dev",
+
+  "scope": {
+    "exp_id": "0001a286-4eb0-70ec-8fe5-53744cf5236b",
+    "product_spec_id": "0001a281-c794-7882-be5c-61073832959c"
+  },
+  "collections": {
+    "motion_player_result": {
+      "n": 9,
+      "sha256": "2dada442199feb506d2c8fe46cf7ce62e6a73c7562376c2e83ff14829f9b8345"
+    },
+    "motion_player_summary": {
+      "n": 1,
+      "sha256": "7de04ce579d0491f5b02a64be1a61230b07d2fff1959fad8d3e9ab70a22796ac"
+    }
+  }
+}

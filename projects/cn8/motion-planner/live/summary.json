@@ -1,0 +1,1527 @@
+{
+ "status": {
+  "code": 0,
+  "message": "Success"
+ },
+ "experiment_id": "0001a286-4eb0-70ec-8fe5-53744cf5236b",
+ "specs": [
+  {
+   "spec_name": "Full HEV LHD",
+   "num_total_targets": 314,
+   "num_assigned_targets": 307,
+   "stations": [
+    {
+     "name": "station_152",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 1,
+     "assigned_targets": 47,
+     "total_cycle_time": 18992.0,
+     "robots": [
+      {
+       "name": "S152-R01",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-011-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18508.0,
+       "task_running_time": 18508.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R02",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-021-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 16577.0,
+       "task_running_time": 16577.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R03",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-031-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18992.0,
+       "task_running_time": 18992.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-041-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18870.0,
+       "task_running_time": 18870.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_153",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 37,
+     "total_cycle_time": 23558.0,
+     "robots": [
+      {
+       "name": "S153-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-011-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 20442.0,
+       "task_running_time": 20442.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-021-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": 15552.0,
+       "task_running_time": 15552.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-031-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": 23558.0,
+       "task_running_time": 23558.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-041-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 3,
+       "total_cycle_time": 11167.0,
+       "task_running_time": 11167.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_154",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 2,
+     "tool_types": 1,
+     "assigned_targets": 5,
+     "total_cycle_time": 9935.0,
+     "robots": [
+      {
+       "name": "S154-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-54-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 1,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S154-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-54-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 4,
+       "total_cycle_time": 9935.0,
+       "task_running_time": 9935.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_155",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 37,
+     "total_cycle_time": 22777.0,
+     "robots": [
+      {
+       "name": "S155-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 22777.0,
+       "task_running_time": 22777.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 5,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 5,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_156",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 42,
+     "total_cycle_time": 19427.0,
+     "robots": [
+      {
+       "name": "S156-R03",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 18642.0,
+       "task_running_time": 18642.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R04",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 18602.0,
+       "task_running_time": 18602.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19427.0,
+       "task_running_time": 19427.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19035.0,
+       "task_running_time": 19035.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_157",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 2,
+     "tool_types": 1,
+     "assigned_targets": 28,
+     "total_cycle_time": 27635.0,
+     "robots": [
+      {
+       "name": "S157-R05",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-57-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 27003.0,
+       "task_running_time": 27003.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S157-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-57-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 27635.0,
+       "task_running_time": 27635.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_158",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 44,
+     "total_cycle_time": 23843.0,
+     "robots": [
+      {
+       "name": "S158-R03",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23702.0,
+       "task_running_time": 23702.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R04",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23843.0,
+       "task_running_time": 23843.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": 21125.0,
+       "task_running_time": 21125.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_159",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 3,
+     "tool_types": 1,
+     "assigned_targets": 22,
+     "total_cycle_time": 16523.0,
+     "robots": [
+      {
+       "name": "S159-R01",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 6,
+       "total_cycle_time": 10430.0,
+       "task_running_time": 10430.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S159-R02",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 6,
+       "total_cycle_time": 11362.0,
+       "task_running_time": 11362.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S159-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 16523.0,
+       "task_running_time": 16523.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_160",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 45,
+     "total_cycle_time": 24050.0,
+     "robots": [
+      {
+       "name": "S160-R03",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23380.0,
+       "task_running_time": 23380.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R05",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 24050.0,
+       "task_running_time": 24050.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19408.0,
+       "task_running_time": 19408.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    }
+   ],
+   "product_spec_id": "0001a281-c794-7882-be5c-61073832959c"
+  },
+  {
+   "spec_name": "Full HEV RHD",
+   "num_total_targets": 312,
+   "num_assigned_targets": 305,
+   "stations": [
+    {
+     "name": "station_152",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 1,
+     "assigned_targets": 47,
+     "total_cycle_time": 19017.0,
+     "robots": [
+      {
+       "name": "S152-R01",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-011-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18468.0,
+       "task_running_time": 18468.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R02",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-021-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 16577.0,
+       "task_running_time": 16577.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R03",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-031-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 19017.0,
+       "task_running_time": 19017.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-041-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18998.0,
+       "task_running_time": 18998.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_153",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 37,
+     "total_cycle_time": 23328.0,
+     "robots": [
+      {
+       "name": "S153-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-011-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 21587.0,
+       "task_running_time": 21587.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-021-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": 16962.0,
+       "task_running_time": 16962.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-031-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": 23328.0,
+       "task_running_time": 23328.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-041-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 3,
+       "total_cycle_time": 11250.0,
+       "task_running_time": 11250.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_154",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 2,
+     "tool_types": 1,
+     "assigned_targets": 5,
+     "total_cycle_time": 9983.0,
+     "robots": [
+      {
+       "name": "S154-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-54-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 1,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S154-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-54-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 4,
+       "total_cycle_time": 9983.0,
+       "task_running_time": 9983.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_155",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 37,
+     "total_cycle_time": 22765.0,
+     "robots": [
+      {
+       "name": "S155-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 22765.0,
+       "task_running_time": 22765.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 5,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 5,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_156",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 42,
+     "total_cycle_time": 19648.0,
+     "robots": [
+      {
+       "name": "S156-R03",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 18690.0,
+       "task_running_time": 18690.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R04",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 18775.0,
+       "task_running_time": 18775.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19648.0,
+       "task_running_time": 19648.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19035.0,
+       "task_running_time": 19035.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_157",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 2,
+     "tool_types": 1,
+     "assigned_targets": 28,
+     "total_cycle_time": 27113.0,
+     "robots": [
+      {
+       "name": "S157-R05",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-57-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 27113.0,
+       "task_running_time": 27113.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S157-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-57-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 27078.0,
+       "task_running_time": 27078.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_158",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 44,
+     "total_cycle_time": 23853.0,
+     "robots": [
+      {
+       "name": "S158-R03",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23853.0,
+       "task_running_time": 23853.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R04",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23843.0,
+       "task_running_time": 23843.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": 21417.0,
+       "task_running_time": 21417.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_159",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 3,
+     "tool_types": 1,
+     "assigned_targets": 22,
+     "total_cycle_time": 16500.0,
+     "robots": [
+      {
+       "name": "S159-R01",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 6,
+       "total_cycle_time": 10428.0,
+       "task_running_time": 10428.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S159-R02",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 6,
+       "total_cycle_time": 12102.0,
+       "task_running_time": 12102.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S159-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 16500.0,
+       "task_running_time": 16500.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_160",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 43,
+     "total_cycle_time": 23627.0,
+     "robots": [
+      {
+       "name": "S160-R03",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23627.0,
+       "task_running_time": 23627.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R05",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 8,
+       "total_cycle_time": 20572.0,
+       "task_running_time": 20572.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19533.0,
+       "task_running_time": 19533.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    }
+   ],
+   "product_spec_id": "0001a281-c79b-74bb-b7fc-a6c43f8f954e"
+  },
+  {
+   "spec_name": "Full ICE LHD",
+   "num_total_targets": 299,
+   "num_assigned_targets": 292,
+   "stations": [
+    {
+     "name": "station_152",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 1,
+     "assigned_targets": 39,
+     "total_cycle_time": 18962.0,
+     "robots": [
+      {
+       "name": "S152-R01",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-011-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 8,
+       "total_cycle_time": 12693.0,
+       "task_running_time": 12693.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R02",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-021-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 7,
+       "total_cycle_time": 11065.0,
+       "task_running_time": 11065.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R03",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-031-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18962.0,
+       "task_running_time": 18962.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S152-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-52-WE-WDG-AGR-041-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 18870.0,
+       "task_running_time": 18870.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_153",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 37,
+     "total_cycle_time": 23673.0,
+     "robots": [
+      {
+       "name": "S153-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-011-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 18988.0,
+       "task_running_time": 18988.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-021-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 17225.0,
+       "task_running_time": 17225.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-031-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": 23673.0,
+       "task_running_time": 23673.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S153-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-53-WE-WDG-AGR-041-CM",
+       "filter_name": "Before Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 3,
+       "total_cycle_time": 11250.0,
+       "task_running_time": 11250.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_154",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 2,
+     "tool_types": 1,
+     "assigned_targets": 5,
+     "total_cycle_time": 10093.0,
+     "robots": [
+      {
+       "name": "S154-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-54-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 1,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S154-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-54-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 4,
+       "total_cycle_time": 10093.0,
+       "task_running_time": 10093.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_155",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 36,
+     "total_cycle_time": 21212.0,
+     "robots": [
+      {
+       "name": "S155-R01",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R02",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 13,
+       "total_cycle_time": 21212.0,
+       "task_running_time": 21212.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 5,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S155-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-55-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 5,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_156",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 42,
+     "total_cycle_time": 19657.0,
+     "robots": [
+      {
+       "name": "S156-R03",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 18645.0,
+       "task_running_time": 18645.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R04",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 18822.0,
+       "task_running_time": 18822.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19657.0,
+       "task_running_time": 19657.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S156-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-56-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19035.0,
+       "task_running_time": 19035.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_157",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 2,
+     "tool_types": 1,
+     "assigned_targets": 28,
+     "total_cycle_time": 27003.0,
+     "robots": [
+      {
+       "name": "S157-R05",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-57-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 27003.0,
+       "task_running_time": 27003.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S157-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-57-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 14,
+       "total_cycle_time": 26638.0,
+       "task_running_time": 26638.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_158",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 41,
+     "total_cycle_time": 23838.0,
+     "robots": [
+      {
+       "name": "S158-R03",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": 19290.0,
+       "task_running_time": 19290.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R04",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23838.0,
+       "task_running_time": 23838.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R05",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S158-R06",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-58-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": 21190.0,
+       "task_running_time": 21190.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_159",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 3,
+     "tool_types": 1,
+     "assigned_targets": 22,
+     "total_cycle_time": 16523.0,
+     "robots": [
+      {
+       "name": "S159-R01",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 6,
+       "total_cycle_time": 10428.0,
+       "task_running_time": 10428.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S159-R02",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 6,
+       "total_cycle_time": 12102.0,
+       "task_running_time": 12102.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S159-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-59-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 16523.0,
+       "task_running_time": 16523.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    },
+    {
+     "name": "station_160",
+     "main_line": "Body Build Line",
+     "sub_line": "Body Build Subline",
+     "robot_count": 4,
+     "tool_types": 2,
+     "assigned_targets": 42,
+     "total_cycle_time": 23540.0,
+     "robots": [
+      {
+       "name": "S160-R03",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-011-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 12,
+       "total_cycle_time": 23540.0,
+       "task_running_time": 23540.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R04",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-021-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 9,
+       "total_cycle_time": null,
+       "task_running_time": null,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R05",
+       "tool_type": "WELD_GUN_X_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-031-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 10,
+       "total_cycle_time": 23423.0,
+       "task_running_time": 23423.0,
+       "assigned_task": "SPOT_WELD"
+      },
+      {
+       "name": "S160-R06",
+       "tool_type": "WELD_GUN_C_TYPE",
+       "tool_name": "BD-1BB-BLD-60-WE-WDG-AGR-041-CM",
+       "filter_name": "After Sillside",
+       "key": 0,
+       "baseline": 0,
+       "assigned_target": 11,
+       "total_cycle_time": 19710.0,
+       "task_running_time": 19710.0,
+       "assigned_task": "SPOT_WELD"
+      }
+     ],
+     "assigned_tasks": [
+      "SPOT_WELD"
+     ]
+    }
+   ],
+   "product_spec_id": "0001a281-c7a0-7a48-81a4-a39db8d5ec51"
+  }
+ ]
+}

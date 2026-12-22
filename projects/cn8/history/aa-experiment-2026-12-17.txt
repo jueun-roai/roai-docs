@@ -1,0 +1,67 @@
+CN8 v2 데이터 | Console dev 157은 실제 AA 실행에 실패했고, 수동 표시가 없는 933건 중 504건은 원본 형상 로컬 계산으로 같은 robot을 선택했다
+
+2026-12-17 KST. Console prod 26의 실제 AA를 100% 재현하지 못했다. 새 dev 프로젝트에서 Snapshot과 TM은 완료됐으나 AA의 공통 job이 실패했다. 서버에서 채점할 수 있는 AA는 0건, 비교 불가는 1,238건이다. 미배정으로 바꿔 세지 않았다. 원본 형상을 쓴 별도 로컬 실험은 1,200건의 배정과 16건의 미배정을 산출했고 22건은 물리적 후보가 없었다. 수동 표시가 없는 933건 중 504건에서 같은 robot을, 75건에서 같은 robot과 같은 작업 index를 다시 얻었다. 933건 전체에 과거 prod TM을 통제 입력으로 준 별도 실험은 각각 511건과 129건이다.
+
+1. 서버에서 직접 확인한 값
+
+  Console dev 157  https://xelo-console.dev.roai.im/dashboard/projects/157/optimizer/target-manager
+  Factory 0001a280-c719-7dfb-86ae-266b0575b5f3
+  Product 0001a280-c71a-748a-b3ce-014493a89b4b
+  TM experiment 0001a280-da6e-7b96-b310-1afdcbbc0dcf
+  AA v2 7 experiment 0001a281-065e-7a41-879e-f74682b301a9
+  공통 AA workflow 0001a281-0661-779e-b8f8-84f0a354fd88
+  auto_assign job aa-20261216-054, 버전 2.0.0
+  실행 기준 원문 7a83ec53e64c002f670d3da1573a3ba30d6d7714, SHA256 e6732369b648ce664f79211e1e360abcc3e3e6a16862db9ea94bed2cbc9f3bc6
+  AA 비교 기준 SHA256 83766ceb7388fe72e904b3e7bb6cb1483583a436181a397a64e34308ea660993
+
+TM은 Standard로 Snapshot 4개, 사전 처리 4개, station 36개, 후처리 4개가 완료됐다. dev 156 r6와 dev 157 r7에서 38,378쌍의 status가 전부 같다. prod 26에 저장된 행만 대조하면 24,488/27,736 일치, 3,248건 차이다. prod에서 저장 행이 없는 경우를 NOT_CALCULATED로 투영한 참고 수치는 34,916/38,378이다. 두 분모를 섞지 않는다.
+
+prod 배정 1,222개 중 같은 robot이 가능한 경우 942개, 불가능 276개, NOT_CALCULATED 4개다. 가능한 942개 중 110개는 다른 available이 있어 provisional 우선순위에서 빠진다. 남은 832개는 후보이지 배정 성공이 아니다. 빈 후보 100개는 모두 수동 표시가 없는 집단이고 보수적 집합에는 50개가 들어 있다.
+
+서버 판정은 spec별로 HEV LHD 318개 중 원래 robot 작업 가능 240개, 빈 후보 26개다. HEV RHD는 316개 중 238개와 25개, ICE LHD는 303개 중 233개와 25개, ICE RHD는 301개 중 231개와 24개다. 각 spec의 미배정 4건도 비교 분모에 유지했다.
+
+방향별 파일 27,912개의 Snapshot ID를 확인했다. prod robot에서 작업 가능한 942건 중 930건은 기준과 완전히 같은 6축 Offset이 없고 12건은 기준 Offset부터 비었다. 나머지 280건은 원래 robot을 쓰지 못한다. 기준 flip과 회전각을 그대로 쓸 수 있는 경우는 286건이었다. 이는 TM에서의 pose 진단이고 AA가 실제 선택했다는 뜻은 아니다. service/unresolved7.tsv의 dev 후보 통과와 Offset 열은 독립 조건이며 합산하지 않는다.
+
+AA는 같은 네 Snapshot을 사용했다. aa_pre 성공 뒤 auto_assign 하나가 실패했다. aa_post와 IK 관련 38개 작업은 취소됐다. 네 spec의 FAILED는 공통 job 실패를 공유한다. 서버의 마지막 이벤트는 Job has reached the specified backoff limit이다. 36개 결과 GET을 두 차례 수행했고 양쪽 모두 404였다. summary의 Project snapshot not found는 완료된 AA 결과를 선택하지 못한 상태다. TM Snapshot은 네 개 모두 존재한다. MP 입력이 될 AA가 없어 MP를 실행하지 못했다. AWS SSO가 만료됐고 Datadog은 재인증을 요구해 컨테이너 내부 예외는 확인하지 못했다. 서버에 저장된 TM을 고정해 현행 코드를 실행하면 정확히 빈 후보 100개에서 ProblemValidationError가 발생한다. 이 오류를 서버 로그에서 직접 읽은 것으로 간주하지 않는다.
+
+2. 수동 여부를 분리한 실험
+
+동일 robot 수 / robot과 작업 index가 함께 같은 수. 분모에 빈 후보와 실패를 그대로 포함했다.
+
+  집단                              prod 배정    기본 AA     prod TM 대조     원본 형상 로컬
+  전체                                  1222      340/67        658/145             624/99
+  수동 표시 필드 없음                     933      304/65        511/129             504/75
+  위 집단 중 이력이 더 확실한 부분         567      170/31         307/99             315/56
+  수동 표시 문서에 속함                   289       36/2         147/16              120/24
+
+기본 AA는 prod TM으로 현행 코드를 다시 실행한 stdprod다. prod TM 대조는 prod-complete-joint_side_mirror_pose 하나다. 원본 형상 로컬은 exp_max1-selection_center 한 번의 결과다. 각 행에서 가장 유리한 실행을 골라 합치지 않았다. 수동 필드가 없다고 무조건 자동 계산으로 해석하지 않는다. 31개 문서의 289개 중 16개는 과거와 robot이 다르다. 자세한 구분은 EVIDENCE.txt와 judge/RESULTS.txt에 있다.
+
+3. 원본 형상에서 실제로 검증한 별도 로컬 결과
+
+prod 26의 실제 작업을 목표로 1° 회전 탐색과 station_list의 최대 개방량을 쓰고, Xacro의 기구학과 보정 base, 원본 형상, 원래 tilt 허용, 허용 Offset 탐색, 관절 한계와 충돌 검사를 적용했다. 별도 로컬 배정기는 공정 filter에 station과 robot이 모두 없는 작업을 명시적으로 미배정으로 남겼다. 기존 TM status가 available 또는 provisional인 후보를 두고 spec 공통 target, 좌우 대칭, 부하 분산과 TCP 거리, ROAI TSP를 적용했다. 22개 빈 후보는 실패로 표시했다. 현행 AA라면 이 22개 때문에 전체가 중단된다.
+
+  spec      전체   prod 배정   미배정 일치   빈 후보   같은 robot   같은 index
+  HEV LHD    318         314             4         6          163           24
+  HEV RHD    316         312             4         5          162           25
+  ICE LHD    303         299             4         6          150           25
+  ICE RHD    301         297             4         5          149           25
+  전체      1238        1222            16        22          624           99
+
+배정 여부 1,216/1,238, robot 624/1,222(51.06%), index 99/1,222(8.10%), robot별 전체 순서 0/124다. 같은 robot의 방향은 17건, Offset 6축 완전 일치는 저장값이 있는 1,206개 중 0건이다. prod AA Origin은 모두 빈 배열로 6축 원본 일치율을 산출할 수 없다. 1,200건은 실제 로컬 엔진을 다시 호출해 Origin과 Offset 검사에 통과했다. 연속 경로나 사이클 시간은 검증되지 않았다. center, home, route 세 방식에서 robot과 index를 고정하고 pose만 다시 선택했다. 3,600개 모두 Origin 및 Offset을 검사했으며 방향은 각각 17, 6, 14개가 같았다. 모두 Offset 6축 동일은 0개였다.
+
+4. 무엇이 효과가 있었는가
+
+* prod TM만 고정한 현행 기본 AA는 네 spec의 모든 target을 배정했다. 미배정 16개도 배정해 버렸다. 과거 PP의 filter 정보와 robot 후보를 나누고, 동일 target의 여러 spec에서 가능한 robot의 교집합을 쓰고, 좌우 조건을 적용한 뒤 거리와 부하를 최적화했다. 양쪽 6축이 있는 상태를 확인한 실험에서 배정 여부 1,238/1,238, robot 658/1,222(53.85%), index 145/1,222(11.87%), 방향 23건, Offset 정확 15건이다. 기본 대비 robot 399개 복구와 81개 신규 손실이 있었다. 670개까지 일치한 대조는 12개에서 pose 검증이 부족해 대표로 쓰지 않았다. 이 계산은 prod TM을 재사용한 진단이고 신규 dev 성공이 아니다.
+* 과거 기록의 7월 14일 NSGA-III 목적함수로 좌우 각각 30,000회 계산했을 때 robot 542개, index 126개가 일치했다. station별 최대 5,000회의 내부 최적화를 추가하면 566개와 124개였다. 초기 인간 배정은 넣지 않았다. 당시 실제 사용했던 seed와 원래 데이터가 모두 복구된 것은 아니다.
+* 270개 고유 target의 is_common을 분리해 시험했다. 같은 prod TM에 이 값만 바꾸면 robot 선택 823건이 달라졌다. 원본 false는 340건, true는 333건이 같았다. dev 157 실제 TM으로는 두 조건 모두 빈 후보 100건에서 멈춘다. 따라서 공통 옵션만 보정해도 이번 실패가 풀리지는 않는다.
+* 로컬 5° 단일 Offset에서 빈 후보 60개, 1° 단일 Offset에서 54개, 여러 Offset과 tilt 허용 범위를 함께 탐색하면 22개였다. 1° 동적 개방의 TM은 26,312/27,736(94.87%), 같은 방식의 최대 개방은 26,288/27,736(94.78%)이다. 같은 배정 절차에서 robot 일치는 각각 600개와 624개로 순위가 뒤집힌다. 동적 개방은 prod robot 1,168개를 사용 가능한 상태까지 복구했지만 실제 선택은 그보다 적다.
+* 과거 Xacro의 짧은 PISTON과 대칭 tilt 가설을 함께 쓴 별도 진단군은 빈 후보 0개다. 이 경우 현행 AA 6,000회 탐색이 1,238개를 다 배정했어도 robot은 331개, index는 66개만 같았다. 원본 형상 또는 공정 조건이 달라 이 진단군은 물리적 재현에서 제외했다.
+* S155의 prod 26 원본 589,873개 triangle을 보존한 STEP 3종을 등록해 별도 변환을 시험했다. 원본은 모두 읽히지만 GLB, STL, _col.stl은 반복 조회에서도 403이었다. 정확한 변환기 내부 실패 원인은 알 수 없다. 실제 dev 157에서는 원본을 바꾸지 않은 prod 139 JT를 대조군으로 선택했다. 이 JT는 26의 형상과 다르다. 서버 전용 Factory에는 시험용 S155 fixture도 보존돼 있으며 실행에는 JT 하나만 연결했다.
+
+5. 남은 판단과 파일
+
+공정 판정과 이력 확인은 세 가지로 좁혀진다. 첫째, S160-R06에서 두 모델이 다르게 가리키는 PISTON 끝단 부품의 실제 장착 상태와 FF0494의 tilt 승인 이력이다. 둘째, S154와 S157의 수동 수정 후 실제 사용한 pose가 따로 있었는지다. 셋째, 7월 25일 분배에 투입한 초기 배정과 선택한 실행 ID가 남아 있는지다. 서버 내부 실패 원문 확인에는 AWS SSO 또는 Datadog 재인증도 필요하다.
+
+S154 재배정 8건의 보존된 tool 값은 새 tool 한계를 넘는다. 원본 배정을 유지하는 것과 기존 저장값을 그대로 유효하게 실행하는 것은 동시에 성립하지 않는다. S160의 22건은 현재 원본 형상과 tilt=false에서 연속 각도 전체 검증에 실패했다. 장비 자체의 불가능을 의미하지 않는다. 당시 실제 사용한 PISTON의 기준 형상, FF0494의 tilt 허용 여부, 초기 배정과 후처리 이력이 중요하다. 상세 수치와 원문은 EVIDENCE.txt에 있다.
+
+AA-all.tsv에서 모든 key와 수동 분류, dev 후보와 실패, 독립 실행별 결과를 비교할 수 있다. AA-unmarked.tsv는 무표시 집단이며 blocked22.tsv는 원본 형상에서 남은 22개다. service/unresolved7.tsv와 server_coverage.json은 서버 전수 재확인, solver/runs.tsv와 changes.json은 실험별 집계 및 증감, REPRODUCE.txt는 재실행 방법이다.

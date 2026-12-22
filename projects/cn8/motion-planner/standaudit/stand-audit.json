@@ -1,0 +1,8401 @@
+[
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      2652.364,
+      2121.174,
+      896.844
+    ],
+    "tcp_mm": [
+      2783.447,
+      1773.606,
+      -199.383
+    ],
+    "goal_mm": [
+      2783.447,
+      1773.606,
+      -199.383
+    ],
+    "delta_mm": 0.0,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 956.374,
+        "BASE_PART": 660.722,
+        "attachment": 999.637
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 337.848,
+        "BASE_PART": 357.032,
+        "attachment": 799.439
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0048
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4193_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1510.898,
+      1739.7,
+      440.745
+    ],
+    "tcp_mm": [
+      1789.0,
+      689.699,
+      40.925
+    ],
+    "goal_mm": [
+      1789.0,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 0.0068,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 880.092,
+        "BASE_PART": 622.507,
+        "attachment": 972.487
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4193_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1510.898,
+      1729.7,
+      440.745
+    ],
+    "tcp_mm": [
+      1789.0,
+      679.699,
+      40.925
+    ],
+    "goal_mm": [
+      1789.0,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 10.0014,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 889.409,
+        "BASE_PART": 632.277,
+        "attachment": 979.666
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4317_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1468.818,
+      1739.7,
+      445.538
+    ],
+    "tcp_mm": [
+      1739.9,
+      689.699,
+      40.925
+    ],
+    "goal_mm": [
+      1739.9,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 0.0068,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 879.749,
+        "BASE_PART": 622.441,
+        "attachment": 975.109
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4317_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1468.818,
+      1729.7,
+      445.538
+    ],
+    "tcp_mm": [
+      1739.9,
+      679.699,
+      40.925
+    ],
+    "goal_mm": [
+      1739.9,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 10.0014,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 889.067,
+        "BASE_PART": 632.206,
+        "attachment": 982.266
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4348_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1453.862,
+      1737.0,
+      365.033
+    ],
+    "tcp_mm": [
+      1738.9,
+      686.998,
+      -29.873
+    ],
+    "goal_mm": [
+      1738.9,
+      687.0,
+      -29.879
+    ],
+    "delta_mm": 0.0068,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 859.065,
+        "BASE_PART": 613.457,
+        "attachment": 923.333
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4348_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1453.862,
+      1727.0,
+      365.033
+    ],
+    "tcp_mm": [
+      1738.9,
+      676.998,
+      -29.873
+    ],
+    "goal_mm": [
+      1738.9,
+      687.0,
+      -29.879
+    ],
+    "delta_mm": 10.0017,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 868.636,
+        "BASE_PART": 623.407,
+        "attachment": 930.886
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4136_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1434.398,
+      1736.5,
+      371.038
+    ],
+    "tcp_mm": [
+      1712.5,
+      686.498,
+      -28.782
+    ],
+    "goal_mm": [
+      1712.5,
+      686.5,
+      -28.789
+    ],
+    "delta_mm": 0.0068,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 859.671,
+        "BASE_PART": 614.003,
+        "attachment": 927.073
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4136_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1434.398,
+      1726.5,
+      371.038
+    ],
+    "tcp_mm": [
+      1712.5,
+      676.498,
+      -28.782
+    ],
+    "goal_mm": [
+      1712.5,
+      686.5,
+      -28.789
+    ],
+    "delta_mm": 10.0017,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 869.239,
+        "BASE_PART": 623.949,
+        "attachment": 934.63
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4316_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1297.035,
+      1739.7,
+      383.934
+    ],
+    "tcp_mm": [
+      1553.831,
+      689.698,
+      -29.893
+    ],
+    "goal_mm": [
+      1553.831,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 0.0068,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 855.2,
+        "BASE_PART": 610.054,
+        "attachment": 932.537
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4316_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1297.035,
+      1729.7,
+      383.934
+    ],
+    "tcp_mm": [
+      1553.831,
+      679.698,
+      -29.893
+    ],
+    "goal_mm": [
+      1553.831,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 10.0017,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 864.769,
+        "BASE_PART": 619.995,
+        "attachment": 940.011
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4246_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1251.781,
+      1739.7,
+      392.644
+    ],
+    "tcp_mm": [
+      1493.977,
+      689.698,
+      -29.893
+    ],
+    "goal_mm": [
+      1493.977,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 0.0068,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 854.785,
+        "BASE_PART": 609.961,
+        "attachment": 940.964
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4246_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1251.781,
+      1729.7,
+      392.644
+    ],
+    "tcp_mm": [
+      1493.977,
+      679.698,
+      -29.893
+    ],
+    "goal_mm": [
+      1493.977,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 10.0017,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 864.354,
+        "BASE_PART": 619.896,
+        "attachment": 948.371
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4373_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1520.793,
+      1259.789,
+      -43.64
+    ],
+    "tcp_mm": [
+      1656.5,
+      110.497,
+      -23.344
+    ],
+    "goal_mm": [
+      1656.5,
+      110.499,
+      -23.352
+    ],
+    "delta_mm": 0.0087,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1604.191,
+        "BASE_PART": 1158.202,
+        "attachment": 1170.91
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4373_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1520.793,
+      1250.584,
+      -47.547
+    ],
+    "tcp_mm": [
+      1656.5,
+      101.292,
+      -27.251
+    ],
+    "goal_mm": [
+      1656.5,
+      110.499,
+      -23.352
+    ],
+    "delta_mm": 9.9982,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1611.063,
+        "BASE_PART": 1166.681,
+        "attachment": 1179.137
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4395_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1548.552,
+      1259.195,
+      -42.24
+    ],
+    "tcp_mm": [
+      1700.5,
+      111.865,
+      -26.565
+    ],
+    "goal_mm": [
+      1700.5,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 0.0087,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1601.91,
+        "BASE_PART": 1157.567,
+        "attachment": 1172.15
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4395_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1548.552,
+      1249.989,
+      -46.147
+    ],
+    "tcp_mm": [
+      1700.5,
+      102.659,
+      -30.473
+    ],
+    "goal_mm": [
+      1700.5,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 9.9982,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1608.793,
+        "BASE_PART": 1166.051,
+        "attachment": 1180.371
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4372_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1567.043,
+      1255.84,
+      -34.336
+    ],
+    "tcp_mm": [
+      1743.0,
+      111.865,
+      -26.566
+    ],
+    "goal_mm": [
+      1743.0,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 0.0086,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1602.187,
+        "BASE_PART": 1158.07,
+        "attachment": 1177.393
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4372_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1567.043,
+      1246.635,
+      -38.243
+    ],
+    "tcp_mm": [
+      1743.0,
+      102.659,
+      -30.473
+    ],
+    "goal_mm": [
+      1743.0,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 9.9982,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1609.071,
+        "BASE_PART": 1166.558,
+        "attachment": 1185.578
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4396_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1576.659,
+      1253.018,
+      -28.474
+    ],
+    "tcp_mm": [
+      1768.358,
+      111.55,
+      -26.721
+    ],
+    "goal_mm": [
+      1768.358,
+      111.552,
+      -26.729
+    ],
+    "delta_mm": 0.0086,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1602.669,
+        "BASE_PART": 1157.52,
+        "attachment": 1181.507
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4396_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1576.659,
+      1243.813,
+      -32.382
+    ],
+    "tcp_mm": [
+      1768.358,
+      102.345,
+      -30.629
+    ],
+    "goal_mm": [
+      1768.358,
+      111.552,
+      -26.729
+    ],
+    "delta_mm": 9.9982,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1609.553,
+        "BASE_PART": 1166.014,
+        "attachment": 1189.666
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4274_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1563.293,
+      1238.212,
+      6.84
+    ],
+    "tcp_mm": [
+      1770.5,
+      99.465,
+      2.261
+    ],
+    "goal_mm": [
+      1770.5,
+      99.466,
+      2.253
+    ],
+    "delta_mm": 0.0086,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1625.505,
+        "BASE_PART": 1173.628,
+        "attachment": 1203.981
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4274_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1563.293,
+      1230.848,
+      3.714
+    ],
+    "tcp_mm": [
+      1770.5,
+      92.101,
+      -0.865
+    ],
+    "goal_mm": [
+      1770.5,
+      99.466,
+      2.253
+    ],
+    "delta_mm": 7.9981,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1630.932,
+        "BASE_PART": 1180.327,
+        "attachment": 1210.384
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4275_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1540.51,
+      1219.932,
+      49.914
+    ],
+    "tcp_mm": [
+      1770.5,
+      85.659,
+      34.787
+    ],
+    "goal_mm": [
+      1770.5,
+      85.66,
+      34.778
+    ],
+    "delta_mm": 0.0086,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1651.783,
+        "BASE_PART": 1193.086,
+        "attachment": 1232.725
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4275_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1540.51,
+      1218.091,
+      49.132
+    ],
+    "tcp_mm": [
+      1770.5,
+      83.818,
+      34.005
+    ],
+    "goal_mm": [
+      1770.5,
+      85.66,
+      34.778
+    ],
+    "delta_mm": 1.998,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1653.116,
+        "BASE_PART": 1194.732,
+        "attachment": 1234.286
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      2453.555,
+      2449.591,
+      -352.426
+    ],
+    "tcp_mm": [
+      1525.273,
+      3043.558,
+      -706.256
+    ],
+    "goal_mm": [
+      2783.447,
+      1773.606,
+      -199.383
+    ],
+    "delta_mm": 1858.1436,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 56.346
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0048
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4193_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1585.263,
+      2520.597,
+      -349.832
+    ],
+    "tcp_mm": [
+      2008.755,
+      2870.01,
+      -1368.785
+    ],
+    "goal_mm": [
+      1789.0,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 2605.6299,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4193_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1585.474,
+      2520.407,
+      -359.657
+    ],
+    "tcp_mm": [
+      2007.649,
+      2870.419,
+      -1378.951
+    ],
+    "goal_mm": [
+      1789.0,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 2611.3929,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4317_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1568.844,
+      2523.94,
+      -359.169
+    ],
+    "tcp_mm": [
+      2032.018,
+      2856.46,
+      -1366.442
+    ],
+    "goal_mm": [
+      1739.9,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 2600.1631,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4317_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1569.121,
+      2523.671,
+      -368.911
+    ],
+    "tcp_mm": [
+      2030.603,
+      2857.087,
+      -1376.665
+    ],
+    "goal_mm": [
+      1739.9,
+      689.7,
+      40.918
+    ],
+    "delta_mm": 2606.0733,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4348_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1582.22,
+      2606.194,
+      -366.212
+    ],
+    "tcp_mm": [
+      2079.333,
+      2914.38,
+      -1365.012
+    ],
+    "goal_mm": [
+      1738.9,
+      687.0,
+      -29.879
+    ],
+    "delta_mm": 2619.1019,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4348_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1582.402,
+      2605.919,
+      -375.919
+    ],
+    "tcp_mm": [
+      2077.7,
+      2915.176,
+      -1375.289
+    ],
+    "goal_mm": [
+      1738.9,
+      687.0,
+      -29.879
+    ],
+    "delta_mm": 2624.8206,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4136_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1574.118,
+      2604.031,
+      -371.523
+    ],
+    "tcp_mm": [
+      2083.223,
+      2907.574,
+      -1365.692
+    ],
+    "goal_mm": [
+      1712.5,
+      686.5,
+      -28.789
+    ],
+    "delta_mm": 2618.7622,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4136_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1574.319,
+      2603.719,
+      -381.188
+    ],
+    "tcp_mm": [
+      2081.472,
+      2908.47,
+      -1375.986
+    ],
+    "goal_mm": [
+      1712.5,
+      686.5,
+      -28.789
+    ],
+    "delta_mm": 2624.544,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4316_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1533.623,
+      2621.364,
+      -412.511
+    ],
+    "tcp_mm": [
+      2154.94,
+      2846.016,
+      -1362.877
+    ],
+    "goal_mm": [
+      1553.831,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 2605.3518,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4316_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1533.881,
+      2620.792,
+      -421.807
+    ],
+    "tcp_mm": [
+      2152.494,
+      2847.92,
+      -1373.348
+    ],
+    "goal_mm": [
+      1553.831,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 2611.7358,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4246_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1517.478,
+      2624.232,
+      -429.698
+    ],
+    "tcp_mm": [
+      2162.923,
+      2828.656,
+      -1368.479
+    ],
+    "goal_mm": [
+      1493.977,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 2610.4439,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4246_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1517.745,
+      2623.567,
+      -438.857
+    ],
+    "tcp_mm": [
+      2160.336,
+      2830.861,
+      -1378.966
+    ],
+    "goal_mm": [
+      1493.977,
+      689.7,
+      -29.9
+    ],
+    "delta_mm": 2616.98,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4373_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1977.376,
+      2923.476,
+      -821.459
+    ],
+    "tcp_mm": [
+      2364.946,
+      2773.604,
+      -1901.749
+    ],
+    "goal_mm": [
+      1656.5,
+      110.499,
+      -23.352
+    ],
+    "delta_mm": 3335.0262,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 31.655,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4373_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1978.303,
+      2927.59,
+      -830.612
+    ],
+    "tcp_mm": [
+      2364.67,
+      2778.897,
+      -1911.496
+    ],
+    "goal_mm": [
+      1656.5,
+      110.499,
+      -23.352
+    ],
+    "delta_mm": 3344.6883,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 41.521,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4395_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1978.179,
+      2924.986,
+      -817.697
+    ],
+    "tcp_mm": [
+      2369.436,
+      2786.735,
+      -1898.208
+    ],
+    "goal_mm": [
+      1700.5,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 3332.478,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 25.54,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4395_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1979.049,
+      2929.102,
+      -826.874
+    ],
+    "tcp_mm": [
+      2369.139,
+      2791.948,
+      -1907.947
+    ],
+    "goal_mm": [
+      1700.5,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 3342.077,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 35.434,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4372_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1976.218,
+      2919.662,
+      -818.438
+    ],
+    "tcp_mm": [
+      2382.44,
+      2790.897,
+      -1894.59
+    ],
+    "goal_mm": [
+      1743.0,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 3327.9984,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 19.616,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4372_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1977.059,
+      2923.772,
+      -827.63
+    ],
+    "tcp_mm": [
+      2382.15,
+      2796.063,
+      -1904.334
+    ],
+    "goal_mm": [
+      1743.0,
+      111.866,
+      -26.574
+    ],
+    "delta_mm": 3337.5749,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 29.54,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4396_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1974.397,
+      2915.389,
+      -820.02
+    ],
+    "tcp_mm": [
+      2391.49,
+      2792.982,
+      -1892.75
+    ],
+    "goal_mm": [
+      1768.358,
+      111.552,
+      -26.729
+    ],
+    "delta_mm": 3325.7177,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 16.546,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4396_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1975.224,
+      2919.495,
+      -829.218
+    ],
+    "tcp_mm": [
+      2391.206,
+      2798.124,
+      -1902.497
+    ],
+    "goal_mm": [
+      1768.358,
+      111.552,
+      -26.729
+    ],
+    "delta_mm": 3335.2835,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 26.486,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4274_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1963.301,
+      2880.73,
+      -836.57
+    ],
+    "tcp_mm": [
+      2400.329,
+      2756.329,
+      -1901.103
+    ],
+    "goal_mm": [
+      1770.5,
+      99.466,
+      2.253
+    ],
+    "delta_mm": 3328.4189,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 30.997,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4274_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1964.022,
+      2883.999,
+      -843.922
+    ],
+    "tcp_mm": [
+      2400.163,
+      2760.467,
+      -1908.92
+    ],
+    "goal_mm": [
+      1770.5,
+      99.466,
+      2.253
+    ],
+    "delta_mm": 3336.1627,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 36.092,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4275_origin",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1947.804,
+      2838.476,
+      -858.098
+    ],
+    "tcp_mm": [
+      2415.478,
+      2710.66,
+      -1909.119
+    ],
+    "goal_mm": [
+      1770.5,
+      85.66,
+      34.778
+    ],
+    "delta_mm": 3329.4677,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 67.013,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R03",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4275_offset",
+    "tool_joint": 0.28,
+    "flange_mm": [
+      1948.006,
+      2839.288,
+      -859.933
+    ],
+    "tcp_mm": [
+      2415.457,
+      2711.706,
+      -1911.08
+    ],
+    "goal_mm": [
+      1770.5,
+      85.66,
+      34.778
+    ],
+    "delta_mm": 3331.4344,
+    "stand_bounds_mm": [
+      [
+        1255.35,
+        2469.77,
+        -977.99
+      ],
+      [
+        2261.31,
+        3471.98,
+        -182.54
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 67.352,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      2791.006,
+      -1990.66,
+      668.564
+    ],
+    "tcp_mm": [
+      2841.903,
+      -1791.926,
+      -238.527
+    ],
+    "goal_mm": [
+      2841.903,
+      -1791.926,
+      -238.527
+    ],
+    "delta_mm": 0.0,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 716.916,
+        "CYLINDER": 1010.963,
+        "BASE_PART": 760.192,
+        "PISTON": 1014.546,
+        "PISTON_ARM": 624.263,
+        "attachment": 1196.591
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON_ARM": 199.134,
+        "CYLINDER_ARM": 558.389,
+        "PISTON": 266.141,
+        "CYLINDER": 376.462,
+        "BASE_PART": 380.128,
+        "attachment": 550.988
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0037
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4199_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1303.292,
+      -689.702,
+      820.405
+    ],
+    "tcp_mm": [
+      1739.9,
+      -689.699,
+      -0.737
+    ],
+    "goal_mm": [
+      1739.9,
+      -689.7,
+      -0.742
+    ],
+    "delta_mm": 0.0054,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1504.224,
+        "CYLINDER": 1712.412,
+        "BASE_PART": 1523.856,
+        "PISTON": 1702.208,
+        "PISTON_ARM": 1156.235,
+        "attachment": 1855.796
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4199_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1303.292,
+      -679.702,
+      820.405
+    ],
+    "tcp_mm": [
+      1739.9,
+      -679.699,
+      -0.737
+    ],
+    "goal_mm": [
+      1739.9,
+      -689.7,
+      -0.742
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1513.743,
+        "CYLINDER": 1720.0,
+        "BASE_PART": 1532.305,
+        "PISTON": 1709.562,
+        "PISTON_ARM": 1164.919,
+        "attachment": 1863.135
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4196_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1364.116,
+      -686.502,
+      833.498
+    ],
+    "tcp_mm": [
+      1712.5,
+      -686.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1712.5,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 0.0056,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1499.439,
+        "CYLINDER": 1718.264,
+        "BASE_PART": 1531.159,
+        "PISTON": 1708.104,
+        "PISTON_ARM": 1148.467,
+        "attachment": 1863.919
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4196_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1364.116,
+      -676.502,
+      833.498
+    ],
+    "tcp_mm": [
+      1712.5,
+      -676.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1712.5,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 10.0007,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1509.013,
+        "CYLINDER": 1725.845,
+        "BASE_PART": 1539.588,
+        "PISTON": 1715.45,
+        "PISTON_ARM": 1157.239,
+        "attachment": 1871.243
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4248_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1409.995,
+      -686.502,
+      865.19
+    ],
+    "tcp_mm": [
+      1666.337,
+      -686.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1666.337,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 0.0056,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1500.275,
+        "CYLINDER": 1736.406,
+        "BASE_PART": 1549.518,
+        "PISTON": 1726.72,
+        "PISTON_ARM": 1151.261,
+        "attachment": 1885.052
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4248_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1409.995,
+      -676.502,
+      865.19
+    ],
+    "tcp_mm": [
+      1666.337,
+      -676.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1666.337,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 10.0007,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1509.849,
+        "CYLINDER": 1743.907,
+        "BASE_PART": 1557.848,
+        "PISTON": 1733.985,
+        "PISTON_ARM": 1160.036,
+        "attachment": 1892.295
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4326_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1476.887,
+      -707.977,
+      887.088
+    ],
+    "tcp_mm": [
+      1637.175,
+      -688.292,
+      -28.783
+    ],
+    "goal_mm": [
+      1637.175,
+      -688.293,
+      -28.789
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1498.857,
+        "CYLINDER": 1734.292,
+        "BASE_PART": 1538.74,
+        "PISTON": 1725.967,
+        "PISTON_ARM": 1150.786,
+        "attachment": 1883.358
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4326_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1475.668,
+      -698.052,
+      887.088
+    ],
+    "tcp_mm": [
+      1635.956,
+      -678.367,
+      -28.783
+    ],
+    "goal_mm": [
+      1637.175,
+      -688.293,
+      -28.789
+    ],
+    "delta_mm": 10.0007,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1508.378,
+        "CYLINDER": 1741.65,
+        "BASE_PART": 1546.889,
+        "PISTON": 1733.091,
+        "PISTON_ARM": 1159.503,
+        "attachment": 1890.447
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4154_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      940.458,
+      -689.703,
+      905.461
+    ],
+    "tcp_mm": [
+      908.0,
+      -689.699,
+      -23.973
+    ],
+    "goal_mm": [
+      908.0,
+      -689.7,
+      -23.979
+    ],
+    "delta_mm": 0.0065,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1592.084,
+        "CYLINDER": 1814.831,
+        "BASE_PART": 1676.031,
+        "PISTON": 1823.792,
+        "PISTON_ARM": 1268.14,
+        "attachment": 1974.628
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4154_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      940.458,
+      -679.703,
+      905.461
+    ],
+    "tcp_mm": [
+      908.0,
+      -679.699,
+      -23.973
+    ],
+    "goal_mm": [
+      908.0,
+      -689.7,
+      -23.979
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1601.112,
+        "CYLINDER": 1822.08,
+        "BASE_PART": 1683.717,
+        "PISTON": 1830.657,
+        "PISTON_ARM": 1276.119,
+        "attachment": 1981.552
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4139_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      967.625,
+      -689.703,
+      899.074
+    ],
+    "tcp_mm": [
+      854.286,
+      -689.699,
+      -23.993
+    ],
+    "goal_mm": [
+      854.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 0.0066,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1610.611,
+        "CYLINDER": 1800.355,
+        "BASE_PART": 1679.411,
+        "PISTON": 1814.792,
+        "PISTON_ARM": 1285.494,
+        "attachment": 1961.477
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4139_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      967.625,
+      -679.703,
+      899.074
+    ],
+    "tcp_mm": [
+      854.286,
+      -679.699,
+      -23.993
+    ],
+    "goal_mm": [
+      854.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1619.536,
+        "CYLINDER": 1807.663,
+        "BASE_PART": 1687.081,
+        "PISTON": 1821.691,
+        "PISTON_ARM": 1293.359,
+        "attachment": 1968.447
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4194_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      981.739,
+      -689.702,
+      888.92
+    ],
+    "tcp_mm": [
+      804.286,
+      -689.699,
+      -23.993
+    ],
+    "goal_mm": [
+      804.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 0.0066,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1629.25,
+        "CYLINDER": 1787.671,
+        "BASE_PART": 1683.13,
+        "PISTON": 1806.61,
+        "PISTON_ARM": 1302.997,
+        "attachment": 1949.506
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4194_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      981.739,
+      -679.702,
+      888.92
+    ],
+    "tcp_mm": [
+      804.286,
+      -679.699,
+      -23.993
+    ],
+    "goal_mm": [
+      804.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1638.074,
+        "CYLINDER": 1795.032,
+        "BASE_PART": 1690.784,
+        "PISTON": 1813.542,
+        "PISTON_ARM": 1310.757,
+        "attachment": 1956.519
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4208_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      642.559,
+      -1601.406,
+      76.116
+    ],
+    "tcp_mm": [
+      911.925,
+      -711.361,
+      63.369
+    ],
+    "goal_mm": [
+      911.925,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 0.0052,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1037.108,
+        "CYLINDER": 1023.277,
+        "BASE_PART": 847.899,
+        "PISTON": 1099.147,
+        "PISTON_ARM": 1196.882,
+        "attachment": 994.954
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4208_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      643.088,
+      -1601.709,
+      66.135
+    ],
+    "tcp_mm": [
+      912.453,
+      -711.664,
+      53.387
+    ],
+    "goal_mm": [
+      911.925,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 9.9948,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1033.168,
+        "CYLINDER": 1018.872,
+        "BASE_PART": 843.49,
+        "PISTON": 1094.007,
+        "PISTON_ARM": 1190.475,
+        "attachment": 989.472
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4259_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      902.562,
+      -1651.132,
+      90.483
+    ],
+    "tcp_mm": [
+      948.936,
+      -722.646,
+      64.755
+    ],
+    "goal_mm": [
+      948.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 0.0054,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 879.521,
+        "CYLINDER": 865.205,
+        "BASE_PART": 736.373,
+        "PISTON": 942.599,
+        "PISTON_ARM": 1049.691,
+        "attachment": 793.244
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4259_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      902.72,
+      -1651.223,
+      87.488
+    ],
+    "tcp_mm": [
+      949.095,
+      -722.737,
+      61.76
+    ],
+    "goal_mm": [
+      948.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 2.9946,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 878.108,
+        "CYLINDER": 863.638,
+        "BASE_PART": 734.866,
+        "PISTON": 940.8,
+        "PISTON_ARM": 1047.489,
+        "attachment": 792.038
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4331_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      911.894,
+      -1649.685,
+      96.443
+    ],
+    "tcp_mm": [
+      978.936,
+      -722.646,
+      64.755
+    ],
+    "goal_mm": [
+      978.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 0.0053,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 884.237,
+        "CYLINDER": 867.11,
+        "BASE_PART": 729.554,
+        "PISTON": 940.305,
+        "PISTON_ARM": 1037.811,
+        "attachment": 810.548
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4331_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      911.736,
+      -1649.776,
+      93.448
+    ],
+    "tcp_mm": [
+      978.778,
+      -722.737,
+      61.76
+    ],
+    "goal_mm": [
+      978.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 2.9948,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 883.002,
+        "CYLINDER": 865.719,
+        "BASE_PART": 728.232,
+        "PISTON": 938.661,
+        "PISTON_ARM": 1035.728,
+        "attachment": 808.814
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4255_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      962.562,
+      -1651.132,
+      90.482
+    ],
+    "tcp_mm": [
+      1008.936,
+      -722.646,
+      64.755
+    ],
+    "goal_mm": [
+      1008.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 0.0053,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 847.868,
+        "CYLINDER": 834.021,
+        "BASE_PART": 714.37,
+        "PISTON": 911.614,
+        "PISTON_ARM": 1021.613,
+        "attachment": 745.226
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4255_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      962.72,
+      -1651.223,
+      87.488
+    ],
+    "tcp_mm": [
+      1009.095,
+      -722.737,
+      61.76
+    ],
+    "goal_mm": [
+      1008.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 2.9947,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 846.414,
+        "CYLINDER": 832.408,
+        "BASE_PART": 712.838,
+        "PISTON": 909.766,
+        "PISTON_ARM": 1019.442,
+        "attachment": 743.956
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4147_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1330.784,
+      -1596.589,
+      75.149
+    ],
+    "tcp_mm": [
+      1045.948,
+      -711.361,
+      63.37
+    ],
+    "goal_mm": [
+      1045.948,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 0.0061,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 780.456,
+        "CYLINDER": 770.414,
+        "BASE_PART": 709.596,
+        "PISTON": 830.627,
+        "PISTON_ARM": 935.462,
+        "attachment": 506.291
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4147_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1330.255,
+      -1596.892,
+      65.168
+    ],
+    "tcp_mm": [
+      1045.419,
+      -711.664,
+      53.388
+    ],
+    "goal_mm": [
+      1045.948,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 9.9939,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 775.77,
+        "CYLINDER": 765.283,
+        "BASE_PART": 703.197,
+        "PISTON": 824.439,
+        "PISTON_ARM": 928.075,
+        "attachment": 501.341
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      2791.006,
+      -1990.66,
+      668.564
+    ],
+    "tcp_mm": [
+      2841.903,
+      -1791.926,
+      -238.527
+    ],
+    "goal_mm": [
+      2841.903,
+      -1791.926,
+      -238.527
+    ],
+    "delta_mm": 0.0,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 716.916,
+        "CYLINDER": 1010.963,
+        "BASE_PART": 760.192,
+        "PISTON": 1014.546,
+        "PISTON_ARM": 624.263,
+        "attachment": 1196.591
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON_ARM": 199.134,
+        "CYLINDER_ARM": 558.389,
+        "PISTON": 266.141,
+        "CYLINDER": 376.462,
+        "BASE_PART": 380.128,
+        "attachment": 550.988
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0037
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4199_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1303.292,
+      -689.702,
+      820.405
+    ],
+    "tcp_mm": [
+      1739.9,
+      -689.699,
+      -0.737
+    ],
+    "goal_mm": [
+      1739.9,
+      -689.7,
+      -0.742
+    ],
+    "delta_mm": 0.0054,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1504.224,
+        "CYLINDER": 1712.412,
+        "BASE_PART": 1523.856,
+        "PISTON": 1702.208,
+        "PISTON_ARM": 1156.235,
+        "attachment": 1855.796
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4199_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1303.292,
+      -679.702,
+      820.405
+    ],
+    "tcp_mm": [
+      1739.9,
+      -679.699,
+      -0.737
+    ],
+    "goal_mm": [
+      1739.9,
+      -689.7,
+      -0.742
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1513.743,
+        "CYLINDER": 1720.0,
+        "BASE_PART": 1532.305,
+        "PISTON": 1709.562,
+        "PISTON_ARM": 1164.919,
+        "attachment": 1863.135
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4196_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1364.116,
+      -686.502,
+      833.498
+    ],
+    "tcp_mm": [
+      1712.5,
+      -686.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1712.5,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 0.0056,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1499.439,
+        "CYLINDER": 1718.264,
+        "BASE_PART": 1531.159,
+        "PISTON": 1708.104,
+        "PISTON_ARM": 1148.467,
+        "attachment": 1863.919
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4196_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1364.116,
+      -676.502,
+      833.498
+    ],
+    "tcp_mm": [
+      1712.5,
+      -676.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1712.5,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 10.0007,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1509.013,
+        "CYLINDER": 1725.845,
+        "BASE_PART": 1539.588,
+        "PISTON": 1715.45,
+        "PISTON_ARM": 1157.239,
+        "attachment": 1871.243
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4248_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1409.995,
+      -686.502,
+      865.19
+    ],
+    "tcp_mm": [
+      1666.337,
+      -686.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1666.337,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 0.0056,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1500.275,
+        "CYLINDER": 1736.406,
+        "BASE_PART": 1549.518,
+        "PISTON": 1726.72,
+        "PISTON_ARM": 1151.261,
+        "attachment": 1885.052
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4248_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1409.995,
+      -676.502,
+      865.19
+    ],
+    "tcp_mm": [
+      1666.337,
+      -676.499,
+      -28.783
+    ],
+    "goal_mm": [
+      1666.337,
+      -686.5,
+      -28.789
+    ],
+    "delta_mm": 10.0007,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1509.849,
+        "CYLINDER": 1743.907,
+        "BASE_PART": 1557.848,
+        "PISTON": 1733.985,
+        "PISTON_ARM": 1160.036,
+        "attachment": 1892.295
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4326_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1476.887,
+      -707.977,
+      887.088
+    ],
+    "tcp_mm": [
+      1637.175,
+      -688.292,
+      -28.783
+    ],
+    "goal_mm": [
+      1637.175,
+      -688.293,
+      -28.789
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1498.857,
+        "CYLINDER": 1734.292,
+        "BASE_PART": 1538.74,
+        "PISTON": 1725.967,
+        "PISTON_ARM": 1150.786,
+        "attachment": 1883.358
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4326_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1475.668,
+      -698.052,
+      887.088
+    ],
+    "tcp_mm": [
+      1635.956,
+      -678.367,
+      -28.783
+    ],
+    "goal_mm": [
+      1637.175,
+      -688.293,
+      -28.789
+    ],
+    "delta_mm": 10.0007,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1508.378,
+        "CYLINDER": 1741.65,
+        "BASE_PART": 1546.889,
+        "PISTON": 1733.091,
+        "PISTON_ARM": 1159.503,
+        "attachment": 1890.447
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4154_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      940.458,
+      -689.703,
+      905.461
+    ],
+    "tcp_mm": [
+      908.0,
+      -689.699,
+      -23.973
+    ],
+    "goal_mm": [
+      908.0,
+      -689.7,
+      -23.979
+    ],
+    "delta_mm": 0.0065,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1592.084,
+        "CYLINDER": 1814.831,
+        "BASE_PART": 1676.031,
+        "PISTON": 1823.792,
+        "PISTON_ARM": 1268.14,
+        "attachment": 1974.628
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4154_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      940.458,
+      -679.703,
+      905.461
+    ],
+    "tcp_mm": [
+      908.0,
+      -679.699,
+      -23.973
+    ],
+    "goal_mm": [
+      908.0,
+      -689.7,
+      -23.979
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1601.112,
+        "CYLINDER": 1822.08,
+        "BASE_PART": 1683.717,
+        "PISTON": 1830.657,
+        "PISTON_ARM": 1276.119,
+        "attachment": 1981.552
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4139_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      967.625,
+      -689.703,
+      899.074
+    ],
+    "tcp_mm": [
+      854.286,
+      -689.699,
+      -23.993
+    ],
+    "goal_mm": [
+      854.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 0.0066,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1610.611,
+        "CYLINDER": 1800.355,
+        "BASE_PART": 1679.411,
+        "PISTON": 1814.792,
+        "PISTON_ARM": 1285.494,
+        "attachment": 1961.477
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4139_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      967.625,
+      -679.703,
+      899.074
+    ],
+    "tcp_mm": [
+      854.286,
+      -679.699,
+      -23.993
+    ],
+    "goal_mm": [
+      854.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1619.536,
+        "CYLINDER": 1807.663,
+        "BASE_PART": 1687.081,
+        "PISTON": 1821.691,
+        "PISTON_ARM": 1293.359,
+        "attachment": 1968.447
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4194_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      981.739,
+      -689.702,
+      888.92
+    ],
+    "tcp_mm": [
+      804.286,
+      -689.699,
+      -23.993
+    ],
+    "goal_mm": [
+      804.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 0.0066,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1629.25,
+        "CYLINDER": 1787.671,
+        "BASE_PART": 1683.13,
+        "PISTON": 1806.61,
+        "PISTON_ARM": 1302.997,
+        "attachment": 1949.506
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4194_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      981.739,
+      -679.702,
+      888.92
+    ],
+    "tcp_mm": [
+      804.286,
+      -679.699,
+      -23.993
+    ],
+    "goal_mm": [
+      804.286,
+      -689.7,
+      -24.0
+    ],
+    "delta_mm": 10.0006,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1638.074,
+        "CYLINDER": 1795.032,
+        "BASE_PART": 1690.784,
+        "PISTON": 1813.542,
+        "PISTON_ARM": 1310.757,
+        "attachment": 1956.519
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4208_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      642.559,
+      -1601.406,
+      76.116
+    ],
+    "tcp_mm": [
+      911.925,
+      -711.361,
+      63.369
+    ],
+    "goal_mm": [
+      911.925,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 0.0052,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1037.108,
+        "CYLINDER": 1023.277,
+        "BASE_PART": 847.899,
+        "PISTON": 1099.147,
+        "PISTON_ARM": 1196.882,
+        "attachment": 994.954
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4208_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      643.088,
+      -1601.709,
+      66.135
+    ],
+    "tcp_mm": [
+      912.453,
+      -711.664,
+      53.387
+    ],
+    "goal_mm": [
+      911.925,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 9.9948,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1033.168,
+        "CYLINDER": 1018.872,
+        "BASE_PART": 843.49,
+        "PISTON": 1094.007,
+        "PISTON_ARM": 1190.475,
+        "attachment": 989.472
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4259_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      902.562,
+      -1651.132,
+      90.483
+    ],
+    "tcp_mm": [
+      948.936,
+      -722.646,
+      64.755
+    ],
+    "goal_mm": [
+      948.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 0.0054,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 879.521,
+        "CYLINDER": 865.205,
+        "BASE_PART": 736.373,
+        "PISTON": 942.599,
+        "PISTON_ARM": 1049.691,
+        "attachment": 793.244
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4259_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      902.72,
+      -1651.223,
+      87.488
+    ],
+    "tcp_mm": [
+      949.095,
+      -722.737,
+      61.76
+    ],
+    "goal_mm": [
+      948.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 2.9946,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 878.108,
+        "CYLINDER": 863.638,
+        "BASE_PART": 734.866,
+        "PISTON": 940.8,
+        "PISTON_ARM": 1047.489,
+        "attachment": 792.038
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4331_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      911.894,
+      -1649.685,
+      96.443
+    ],
+    "tcp_mm": [
+      978.936,
+      -722.646,
+      64.755
+    ],
+    "goal_mm": [
+      978.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 0.0053,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 884.237,
+        "CYLINDER": 867.11,
+        "BASE_PART": 729.554,
+        "PISTON": 940.305,
+        "PISTON_ARM": 1037.811,
+        "attachment": 810.548
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4331_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      911.736,
+      -1649.776,
+      93.448
+    ],
+    "tcp_mm": [
+      978.778,
+      -722.737,
+      61.76
+    ],
+    "goal_mm": [
+      978.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 2.9948,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 883.002,
+        "CYLINDER": 865.719,
+        "BASE_PART": 728.232,
+        "PISTON": 938.661,
+        "PISTON_ARM": 1035.728,
+        "attachment": 808.814
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4255_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      962.562,
+      -1651.132,
+      90.482
+    ],
+    "tcp_mm": [
+      1008.936,
+      -722.646,
+      64.755
+    ],
+    "goal_mm": [
+      1008.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 0.0053,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 847.868,
+        "CYLINDER": 834.021,
+        "BASE_PART": 714.37,
+        "PISTON": 911.614,
+        "PISTON_ARM": 1021.613,
+        "attachment": 745.226
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4255_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      962.72,
+      -1651.223,
+      87.488
+    ],
+    "tcp_mm": [
+      1009.095,
+      -722.737,
+      61.76
+    ],
+    "goal_mm": [
+      1008.937,
+      -722.646,
+      64.749
+    ],
+    "delta_mm": 2.9947,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 846.414,
+        "CYLINDER": 832.408,
+        "BASE_PART": 712.838,
+        "PISTON": 909.766,
+        "PISTON_ARM": 1019.442,
+        "attachment": 743.956
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4147_origin",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1330.784,
+      -1596.589,
+      75.149
+    ],
+    "tcp_mm": [
+      1045.948,
+      -711.361,
+      63.37
+    ],
+    "goal_mm": [
+      1045.948,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 0.0061,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 780.456,
+        "CYLINDER": 770.414,
+        "BASE_PART": 709.596,
+        "PISTON": 830.627,
+        "PISTON_ARM": 935.462,
+        "attachment": 506.291
+      }
+    }
+  },
+  {
+    "robot": "S158-R04",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4147_offset",
+    "tool_joint": 0.3732309166333157,
+    "flange_mm": [
+      1330.255,
+      -1596.892,
+      65.168
+    ],
+    "tcp_mm": [
+      1045.419,
+      -711.664,
+      53.388
+    ],
+    "goal_mm": [
+      1045.948,
+      -711.361,
+      63.364
+    ],
+    "delta_mm": 9.9939,
+    "stand_bounds_mm": [
+      [
+        1341.39,
+        -3007.88,
+        -1261.75
+      ],
+      [
+        2356.49,
+        -1992.96,
+        -431.68
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 775.77,
+        "CYLINDER": 765.283,
+        "BASE_PART": 703.197,
+        "PISTON": 824.439,
+        "PISTON_ARM": 928.075,
+        "attachment": 501.341
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      261.649,
+      1927.143,
+      952.885
+    ],
+    "tcp_mm": [
+      467.387,
+      1545.787,
+      -353.42
+    ],
+    "goal_mm": [
+      467.387,
+      1545.787,
+      -353.42
+    ],
+    "delta_mm": 0.0,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 671.862,
+        "BASE_PART": 401.57,
+        "attachment": 1228.65
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 477.181,
+        "BASE_PART": 413.035,
+        "attachment": 1114.97
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0037
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4170_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      956.17,
+      998.604,
+      1209.602
+    ],
+    "tcp_mm": [
+      446.293,
+      599.124,
+      -4.744
+    ],
+    "goal_mm": [
+      446.293,
+      599.124,
+      -4.75
+    ],
+    "delta_mm": 0.0058,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1719.132,
+        "BASE_PART": 1312.75,
+        "attachment": 1911.379
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4170_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      953.092,
+      998.604,
+      1200.087
+    ],
+    "tcp_mm": [
+      443.215,
+      599.124,
+      -14.259
+    ],
+    "goal_mm": [
+      446.293,
+      599.124,
+      -4.75
+    ],
+    "delta_mm": 9.9944,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1713.843,
+        "BASE_PART": 1309.109,
+        "attachment": 1902.618
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4416_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      564.737,
+      1410.731,
+      523.952
+    ],
+    "tcp_mm": [
+      505.888,
+      141.933,
+      -6.032
+    ],
+    "goal_mm": [
+      505.888,
+      141.934,
+      -6.039
+    ],
+    "delta_mm": 0.0075,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1726.46,
+        "BASE_PART": 1227.414,
+        "attachment": 1019.198
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4416_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      564.227,
+      1406.157,
+      520.103
+    ],
+    "tcp_mm": [
+      505.378,
+      137.359,
+      -9.881
+    ],
+    "goal_mm": [
+      505.888,
+      141.934,
+      -6.039
+    ],
+    "delta_mm": 5.9956,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1726.798,
+        "BASE_PART": 1226.769,
+        "attachment": 1018.967
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4429_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      462.743,
+      1487.028,
+      150.452
+    ],
+    "tcp_mm": [
+      500.817,
+      116.447,
+      31.074
+    ],
+    "goal_mm": [
+      500.817,
+      116.447,
+      31.066
+    ],
+    "delta_mm": 0.0077,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1473.504,
+        "BASE_PART": 842.441,
+        "attachment": 660.204
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4429_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      461.434,
+      1477.712,
+      147.061
+    ],
+    "tcp_mm": [
+      499.508,
+      107.13,
+      27.683
+    ],
+    "goal_mm": [
+      500.817,
+      116.447,
+      31.066
+    ],
+    "delta_mm": 9.9978,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1477.265,
+        "BASE_PART": 844.882,
+        "attachment": 665.091
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4428_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      475.287,
+      1477.809,
+      172.706
+    ],
+    "tcp_mm": [
+      500.896,
+      106.322,
+      60.629
+    ],
+    "goal_mm": [
+      500.896,
+      106.322,
+      60.622
+    ],
+    "delta_mm": 0.0078,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1499.271,
+        "BASE_PART": 871.774,
+        "attachment": 691.387
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4428_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      473.978,
+      1468.493,
+      169.315
+    ],
+    "tcp_mm": [
+      499.587,
+      97.006,
+      57.239
+    ],
+    "goal_mm": [
+      500.896,
+      106.322,
+      60.622
+    ],
+    "delta_mm": 9.9977,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1502.964,
+        "BASE_PART": 874.127,
+        "attachment": 696.046
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4410_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      481.44,
+      1469.967,
+      190.993
+    ],
+    "tcp_mm": [
+      500.725,
+      98.095,
+      82.416
+    ],
+    "goal_mm": [
+      500.725,
+      98.095,
+      82.408
+    ],
+    "delta_mm": 0.0078,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1518.811,
+        "BASE_PART": 893.199,
+        "attachment": 712.797
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4410_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      480.131,
+      1460.651,
+      187.602
+    ],
+    "tcp_mm": [
+      499.415,
+      88.778,
+      79.025
+    ],
+    "goal_mm": [
+      500.725,
+      98.095,
+      82.408
+    ],
+    "delta_mm": 9.9976,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1522.458,
+        "BASE_PART": 895.499,
+        "attachment": 717.321
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4419_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      507.631,
+      1465.544,
+      193.032
+    ],
+    "tcp_mm": [
+      533.238,
+      94.057,
+      80.956
+    ],
+    "goal_mm": [
+      533.238,
+      94.057,
+      80.948
+    ],
+    "delta_mm": 0.0078,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1532.531,
+        "BASE_PART": 907.815,
+        "attachment": 726.488
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4419_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      506.322,
+      1456.228,
+      189.642
+    ],
+    "tcp_mm": [
+      531.929,
+      84.741,
+      77.565
+    ],
+    "goal_mm": [
+      533.238,
+      94.057,
+      80.948
+    ],
+    "delta_mm": 9.9976,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1536.146,
+        "BASE_PART": 910.077,
+        "attachment": 730.928
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4413_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      501.327,
+      1472.269,
+      176.103
+    ],
+    "tcp_mm": [
+      533.2,
+      101.212,
+      60.425
+    ],
+    "goal_mm": [
+      533.2,
+      101.213,
+      60.417
+    ],
+    "delta_mm": 0.0078,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1514.604,
+        "BASE_PART": 887.931,
+        "attachment": 706.432
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4413_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      500.018,
+      1462.953,
+      172.713
+    ],
+    "tcp_mm": [
+      531.891,
+      91.896,
+      57.034
+    ],
+    "goal_mm": [
+      533.2,
+      101.213,
+      60.417
+    ],
+    "delta_mm": 9.9977,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1518.264,
+        "BASE_PART": 890.248,
+        "attachment": 711.001
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4421_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      489.067,
+      1481.708,
+      156.674
+    ],
+    "tcp_mm": [
+      533.278,
+      111.647,
+      33.494
+    ],
+    "goal_mm": [
+      533.278,
+      111.648,
+      33.486
+    ],
+    "delta_mm": 0.0078,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1490.554,
+        "BASE_PART": 860.505,
+        "attachment": 676.377
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4421_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      487.757,
+      1472.392,
+      153.283
+    ],
+    "tcp_mm": [
+      531.969,
+      102.331,
+      30.104
+    ],
+    "goal_mm": [
+      533.278,
+      111.648,
+      33.486
+    ],
+    "delta_mm": 9.9978,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1494.269,
+        "BASE_PART": 862.888,
+        "attachment": 681.139
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4430_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      631.657,
+      1376.413,
+      574.203
+    ],
+    "tcp_mm": [
+      533.131,
+      123.674,
+      12.836
+    ],
+    "goal_mm": [
+      533.13,
+      123.675,
+      12.828
+    ],
+    "delta_mm": 0.0076,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1800.692,
+        "BASE_PART": 1277.187,
+        "attachment": 1064.833
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4430_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      630.06,
+      1368.967,
+      567.721
+    ],
+    "tcp_mm": [
+      531.533,
+      116.229,
+      6.354
+    ],
+    "goal_mm": [
+      533.13,
+      123.675,
+      12.828
+    ],
+    "delta_mm": 9.9954,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1800.829,
+        "BASE_PART": 1279.105,
+        "attachment": 1063.797
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4423_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      575.856,
+      1409.467,
+      525.017
+    ],
+    "tcp_mm": [
+      533.095,
+      141.78,
+      -9.15
+    ],
+    "goal_mm": [
+      533.095,
+      141.78,
+      -9.158
+    ],
+    "delta_mm": 0.0076,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1731.468,
+        "BASE_PART": 1235.296,
+        "attachment": 1028.605
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4423_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      575.289,
+      1403.377,
+      519.86
+    ],
+    "tcp_mm": [
+      532.528,
+      135.69,
+      -14.307
+    ],
+    "goal_mm": [
+      533.095,
+      141.78,
+      -9.158
+    ],
+    "delta_mm": 7.9955,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1731.932,
+        "BASE_PART": 1234.464,
+        "attachment": 1028.323
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4431_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      510.718,
+      1402.109,
+      538.225
+    ],
+    "tcp_mm": [
+      580.535,
+      144.811,
+      -17.222
+    ],
+    "goal_mm": [
+      580.535,
+      144.812,
+      -17.23
+    ],
+    "delta_mm": 0.0078,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1735.005,
+        "BASE_PART": 1197.589,
+        "attachment": 965.08
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "xacro",
+    "label": "4431_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      510.264,
+      1394.512,
+      531.739
+    ],
+    "tcp_mm": [
+      580.081,
+      137.214,
+      -23.709
+    ],
+    "goal_mm": [
+      580.535,
+      144.812,
+      -17.23
+    ],
+    "delta_mm": 9.9954,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 1735.636,
+        "BASE_PART": 1196.591,
+        "attachment": 963.969
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      492.349,
+      1659.411,
+      -283.894
+    ],
+    "tcp_mm": [
+      -339.546,
+      2667.434,
+      -715.213
+    ],
+    "goal_mm": [
+      467.387,
+      1545.787,
+      -353.42
+    ],
+    "delta_mm": 1428.3304,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 565.993
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [
+        "PISTON",
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 0,
+        "BASE_PART": 0,
+        "attachment": 583.629
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0037
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4170_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      638.968,
+      1459.884,
+      -1454.101
+    ],
+    "tcp_mm": [
+      -661.387,
+      1910.279,
+      -1433.701
+    ],
+    "goal_mm": [
+      446.293,
+      599.124,
+      -4.75
+    ],
+    "delta_mm": 2233.3794,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 384.497,
+        "BASE_PART": 151.257,
+        "attachment": 453.535
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4170_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      631.377,
+      1465.741,
+      -1452.073
+    ],
+    "tcp_mm": [
+      -668.302,
+      1918.126,
+      -1432.635
+    ],
+    "goal_mm": [
+      446.293,
+      599.124,
+      -4.75
+    ],
+    "delta_mm": 2240.7465,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON": 379.531,
+        "BASE_PART": 149.985,
+        "attachment": 444.679
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4416_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      211.299,
+      1978.992,
+      -877.533
+    ],
+    "tcp_mm": [
+      -703.347,
+      1970.431,
+      -1905.903
+    ],
+    "goal_mm": [
+      505.888,
+      141.934,
+      -6.039
+    ],
+    "delta_mm": 2900.8849,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 265.28,
+        "BASE_PART": 0,
+        "attachment": 44.853
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4416_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      208.287,
+      1981.021,
+      -880.661
+    ],
+    "tcp_mm": [
+      -704.217,
+      1976.496,
+      -1910.958
+    ],
+    "goal_mm": [
+      505.888,
+      141.934,
+      -6.039
+    ],
+    "delta_mm": 2908.3822,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 265.152,
+        "BASE_PART": 0,
+        "attachment": 47.208
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4429_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      14.525,
+      2281.042,
+      -747.059
+    ],
+    "tcp_mm": [
+      -592.023,
+      2044.217,
+      -1959.58
+    ],
+    "goal_mm": [
+      500.817,
+      116.447,
+      31.066
+    ],
+    "delta_mm": 2978.8029,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 56.295,
+        "BASE_PART": 0,
+        "attachment": 9.281
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4429_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      12.599,
+      2282.511,
+      -753.468
+    ],
+    "tcp_mm": [
+      -589.759,
+      2052.452,
+      -1969.376
+    ],
+    "goal_mm": [
+      500.817,
+      116.447,
+      31.066
+    ],
+    "delta_mm": 2989.8561,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 63.229,
+        "BASE_PART": 0,
+        "attachment": 15.507
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4428_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      26.104,
+      2263.623,
+      -762.556
+    ],
+    "tcp_mm": [
+      -591.045,
+      2006.384,
+      -1965.531
+    ],
+    "goal_mm": [
+      500.896,
+      106.322,
+      60.622
+    ],
+    "delta_mm": 2984.605,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 64.901,
+        "BASE_PART": 0,
+        "attachment": 18.759
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4428_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      24.079,
+      2265.036,
+      -768.939
+    ],
+    "tcp_mm": [
+      -589.068,
+      2014.62,
+      -1975.395
+    ],
+    "goal_mm": [
+      500.896,
+      106.322,
+      60.622
+    ],
+    "delta_mm": 2995.8278,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 71.879,
+        "BASE_PART": 0,
+        "attachment": 24.268
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4410_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      35.531,
+      2248.386,
+      -772.773
+    ],
+    "tcp_mm": [
+      -585.882,
+      1982.837,
+      -1971.741
+    ],
+    "goal_mm": [
+      500.725,
+      98.095,
+      82.408
+    ],
+    "delta_mm": 2992.0719,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 71.496,
+        "BASE_PART": 0,
+        "attachment": 13.231
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4410_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      33.426,
+      2249.759,
+      -779.155
+    ],
+    "tcp_mm": [
+      -584.075,
+      1991.019,
+      -1981.628
+    ],
+    "goal_mm": [
+      500.725,
+      98.095,
+      82.408
+    ],
+    "delta_mm": 3003.3646,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 78.502,
+        "BASE_PART": 0,
+        "attachment": 18.305
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4419_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      38.85,
+      2252.351,
+      -793.268
+    ],
+    "tcp_mm": [
+      -592.038,
+      1970.352,
+      -1983.5
+    ],
+    "goal_mm": [
+      533.238,
+      94.057,
+      80.948
+    ],
+    "delta_mm": 3008.1018,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 93.187,
+        "BASE_PART": 0,
+        "attachment": 29.814
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4419_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      36.715,
+      2253.685,
+      -799.551
+    ],
+    "tcp_mm": [
+      -590.431,
+      1978.652,
+      -1993.385
+    ],
+    "goal_mm": [
+      533.238,
+      94.057,
+      80.948
+    ],
+    "delta_mm": 3019.4686,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 100.109,
+        "BASE_PART": 0,
+        "attachment": 31.164
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4413_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      29.83,
+      2266.139,
+      -783.832
+    ],
+    "tcp_mm": [
+      -596.802,
+      1993.116,
+      -1978.397
+    ],
+    "goal_mm": [
+      533.2,
+      101.213,
+      60.417
+    ],
+    "delta_mm": 3002.1604,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 87.409,
+        "BASE_PART": 0,
+        "attachment": 33.966
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4413_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      27.769,
+      2267.514,
+      -790.12
+    ],
+    "tcp_mm": [
+      -595.029,
+      2001.46,
+      -1988.257
+    ],
+    "goal_mm": [
+      533.2,
+      101.213,
+      60.417
+    ],
+    "delta_mm": 3013.4542,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 94.306,
+        "BASE_PART": 0,
+        "attachment": 39.259
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4421_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      19.405,
+      2281.132,
+      -768.341
+    ],
+    "tcp_mm": [
+      -597.86,
+      2027.875,
+      -1972.101
+    ],
+    "goal_mm": [
+      533.278,
+      111.648,
+      33.486
+    ],
+    "delta_mm": 2995.627,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 78.736,
+        "BASE_PART": 0,
+        "attachment": 30.087
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4421_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      17.428,
+      2282.554,
+      -774.651
+    ],
+    "tcp_mm": [
+      -595.82,
+      2036.23,
+      -1981.899
+    ],
+    "goal_mm": [
+      533.278,
+      111.648,
+      33.486
+    ],
+    "delta_mm": 3006.7683,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 85.587,
+        "BASE_PART": 0,
+        "attachment": 36.212
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4430_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      256.118,
+      1954.518,
+      -947.123
+    ],
+    "tcp_mm": [
+      -714.345,
+      1920.722,
+      -1922.446
+    ],
+    "goal_mm": [
+      533.13,
+      123.675,
+      12.828
+    ],
+    "delta_mm": 2920.7642,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 320.326,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4430_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      250.716,
+      1957.554,
+      -951.593
+    ],
+    "tcp_mm": [
+      -716.324,
+      1931.097,
+      -1930.534
+    ],
+    "goal_mm": [
+      533.13,
+      123.675,
+      12.828
+    ],
+    "delta_mm": 2933.3548,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART",
+        "attachment"
+      ],
+      "dist_mm": {
+        "PISTON": 321.38,
+        "BASE_PART": 0,
+        "attachment": 0
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4423_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      214.858,
+      1981.605,
+      -885.764
+    ],
+    "tcp_mm": [
+      -696.2,
+      1974.665,
+      -1917.326
+    ],
+    "goal_mm": [
+      533.095,
+      141.78,
+      -9.158
+    ],
+    "delta_mm": 2917.4884,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 268.545,
+        "BASE_PART": 0,
+        "attachment": 48.415
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4423_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      210.837,
+      1984.344,
+      -889.978
+    ],
+    "tcp_mm": [
+      -697.428,
+      1982.665,
+      -1924.022
+    ],
+    "goal_mm": [
+      533.095,
+      141.78,
+      -9.158
+    ],
+    "delta_mm": 2927.4133,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 268.585,
+        "BASE_PART": 0,
+        "attachment": 51.568
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4431_origin",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      216.217,
+      1950.958,
+      -845.384
+    ],
+    "tcp_mm": [
+      -555.179,
+      2121.745,
+      -1972.316
+    ],
+    "goal_mm": [
+      580.535,
+      144.812,
+      -17.23
+    ],
+    "delta_mm": 3003.4093,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 235.618,
+        "BASE_PART": 0,
+        "attachment": 10.449
+      }
+    }
+  },
+  {
+    "robot": "S158-R05",
+    "model": "hs165",
+    "mode": "csv",
+    "label": "4431_offset",
+    "tool_joint": 0.25,
+    "flange_mm": [
+      211.539,
+      1954.79,
+      -851.047
+    ],
+    "tcp_mm": [
+      -555.669,
+      2130.751,
+      -1980.039
+    ],
+    "goal_mm": [
+      580.535,
+      144.812,
+      -17.23
+    ],
+    "delta_mm": 3014.553,
+    "stand_bounds_mm": [
+      [
+        -821.15,
+        1966.49,
+        -1156.67
+      ],
+      [
+        206.65,
+        2994.49,
+        -524.85
+      ]
+    ],
+    "dev158": {
+      "intersections": [
+        "BASE_PART"
+      ],
+      "dist_mm": {
+        "PISTON": 237.051,
+        "BASE_PART": 0,
+        "attachment": 14.628
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      -2058.288,
+      -1729.453,
+      972.153
+    ],
+    "tcp_mm": [
+      -2058.794,
+      -1779.099,
+      -166.94
+    ],
+    "goal_mm": [
+      -2058.794,
+      -1779.099,
+      -166.94
+    ],
+    "delta_mm": 0.0,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 810.496,
+        "CYLINDER": 1191.238,
+        "BASE_PART": 910.501,
+        "PISTON": 1226.622,
+        "PISTON_ARM": 787.63,
+        "attachment": 1344.428
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON_ARM": 231.123,
+        "CYLINDER_ARM": 197.134,
+        "PISTON": 759.433,
+        "CYLINDER": 710.324,
+        "BASE_PART": 422.999,
+        "attachment": 888.679
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0041
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4352_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      299.39,
+      -1094.283,
+      1151.674
+    ],
+    "tcp_mm": [
+      341.807,
+      -665.784,
+      95.933
+    ],
+    "goal_mm": [
+      341.806,
+      -665.785,
+      95.928
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1092.561,
+        "CYLINDER": 1272.362,
+        "BASE_PART": 1218.207,
+        "PISTON": 1537.087,
+        "PISTON_ARM": 1369.716,
+        "attachment": 1417.064
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4352_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      290.071,
+      -1097.575,
+      1150.153
+    ],
+    "tcp_mm": [
+      332.487,
+      -669.076,
+      94.412
+    ],
+    "goal_mm": [
+      341.806,
+      -665.785,
+      95.928
+    ],
+    "delta_mm": 9.998,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1084.821,
+        "CYLINDER": 1265.361,
+        "BASE_PART": 1210.858,
+        "PISTON": 1529.918,
+        "PISTON_ARM": 1362.05,
+        "attachment": 1411.806
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4165_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      339.683,
+      -1095.306,
+      1148.187
+    ],
+    "tcp_mm": [
+      329.714,
+      -637.306,
+      104.091
+    ],
+    "goal_mm": [
+      329.713,
+      -637.306,
+      104.086
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1106.184,
+        "CYLINDER": 1289.445,
+        "BASE_PART": 1233.466,
+        "PISTON": 1553.725,
+        "PISTON_ARM": 1386.402,
+        "attachment": 1426.571
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4165_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      330.53,
+      -1099.091,
+      1146.806
+    ],
+    "tcp_mm": [
+      320.561,
+      -641.09,
+      102.71
+    ],
+    "goal_mm": [
+      329.713,
+      -637.306,
+      104.086
+    ],
+    "delta_mm": 9.9981,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1098.229,
+        "CYLINDER": 1282.263,
+        "BASE_PART": 1225.929,
+        "PISTON": 1546.405,
+        "PISTON_ARM": 1378.581,
+        "attachment": 1421.101
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4224_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      -346.185,
+      -27.309,
+      1118.586
+    ],
+    "tcp_mm": [
+      196.939,
+      -379.585,
+      180.014
+    ],
+    "goal_mm": [
+      196.939,
+      -379.586,
+      180.008
+    ],
+    "delta_mm": 0.0058,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1443.601,
+        "CYLINDER": 1762.963,
+        "BASE_PART": 1663.033,
+        "PISTON": 1988.895,
+        "PISTON_ARM": 1690.106,
+        "attachment": 1996.507
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4224_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      -354.931,
+      -27.309,
+      1113.738
+    ],
+    "tcp_mm": [
+      188.193,
+      -379.585,
+      175.166
+    ],
+    "goal_mm": [
+      196.939,
+      -379.586,
+      180.008
+    ],
+    "delta_mm": 9.9971,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1439.971,
+        "CYLINDER": 1760.024,
+        "BASE_PART": 1659.791,
+        "PISTON": 1985.316,
+        "PISTON_ARM": 1684.001,
+        "attachment": 1993.624
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4358_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -581.869,
+      1349.882
+    ],
+    "tcp_mm": [
+      185.55,
+      -383.907,
+      227.202
+    ],
+    "goal_mm": [
+      185.55,
+      -383.908,
+      227.196
+    ],
+    "delta_mm": 0.0062,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1438.827,
+        "CYLINDER": 1645.375,
+        "BASE_PART": 1583.945,
+        "PISTON": 1873.166,
+        "PISTON_ARM": 1662.135,
+        "attachment": 1884.236
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4358_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -581.869,
+      1349.882
+    ],
+    "tcp_mm": [
+      175.55,
+      -383.907,
+      227.202
+    ],
+    "goal_mm": [
+      185.55,
+      -383.908,
+      227.196
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1436.337,
+        "CYLINDER": 1642.947,
+        "BASE_PART": 1581.307,
+        "PISTON": 1869.895,
+        "PISTON_ARM": 1656.656,
+        "attachment": 1882.47
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4377_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -430.707,
+      1382.334
+    ],
+    "tcp_mm": [
+      185.55,
+      -390.918,
+      243.028
+    ],
+    "goal_mm": [
+      185.55,
+      -390.919,
+      243.022
+    ],
+    "delta_mm": 0.0062,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1461.352,
+        "CYLINDER": 1755.379,
+        "BASE_PART": 1664.876,
+        "PISTON": 1975.523,
+        "PISTON_ARM": 1670.357,
+        "attachment": 2000.639
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4377_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -430.707,
+      1382.334
+    ],
+    "tcp_mm": [
+      175.55,
+      -390.918,
+      243.028
+    ],
+    "goal_mm": [
+      185.55,
+      -390.919,
+      243.022
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1458.584,
+        "CYLINDER": 1753.103,
+        "BASE_PART": 1662.367,
+        "PISTON": 1972.422,
+        "PISTON_ARM": 1664.903,
+        "attachment": 1998.977
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4166_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -426.758,
+      1384.249
+    ],
+    "tcp_mm": [
+      185.55,
+      -406.859,
+      244.423
+    ],
+    "goal_mm": [
+      185.55,
+      -406.859,
+      244.417
+    ],
+    "delta_mm": 0.0062,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1449.894,
+        "CYLINDER": 1758.613,
+        "BASE_PART": 1663.464,
+        "PISTON": 1977.621,
+        "PISTON_ARM": 1659.542,
+        "attachment": 2004.547
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4166_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -426.758,
+      1384.249
+    ],
+    "tcp_mm": [
+      175.55,
+      -406.859,
+      244.423
+    ],
+    "goal_mm": [
+      185.55,
+      -406.859,
+      244.417
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1447.06,
+        "CYLINDER": 1756.338,
+        "BASE_PART": 1660.952,
+        "PISTON": 1974.523,
+        "PISTON_ARM": 1654.052,
+        "attachment": 2002.888
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4284_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.624,
+      -444.939,
+      1386.023
+    ],
+    "tcp_mm": [
+      185.55,
+      -426.783,
+      246.166
+    ],
+    "goal_mm": [
+      185.55,
+      -426.783,
+      246.16
+    ],
+    "delta_mm": 0.0061,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1449.033,
+        "CYLINDER": 1757.58,
+        "BASE_PART": 1661.621,
+        "PISTON": 1967.166,
+        "PISTON_ARM": 1624.448,
+        "attachment": 2010.328
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4284_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.662,
+      -444.068,
+      1386.038
+    ],
+    "tcp_mm": [
+      175.588,
+      -425.911,
+      246.181
+    ],
+    "goal_mm": [
+      185.55,
+      -426.783,
+      246.16
+    ],
+    "delta_mm": 9.9997,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1446.955,
+        "CYLINDER": 1755.91,
+        "BASE_PART": 1659.791,
+        "PISTON": 1964.638,
+        "PISTON_ARM": 1619.54,
+        "attachment": 2009.247
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4283_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -387.047,
+      1386.347
+    ],
+    "tcp_mm": [
+      185.55,
+      -446.707,
+      247.909
+    ],
+    "goal_mm": [
+      185.55,
+      -446.707,
+      247.903
+    ],
+    "delta_mm": 0.006,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1424.056,
+        "CYLINDER": 1783.39,
+        "BASE_PART": 1672.485,
+        "PISTON": 1997.903,
+        "PISTON_ARM": 1634.233,
+        "attachment": 2031.218
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4283_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -387.047,
+      1386.347
+    ],
+    "tcp_mm": [
+      175.55,
+      -446.707,
+      247.909
+    ],
+    "goal_mm": [
+      185.55,
+      -446.707,
+      247.903
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1421.17,
+        "CYLINDER": 1781.147,
+        "BASE_PART": 1669.987,
+        "PISTON": 1994.832,
+        "PISTON_ARM": 1628.663,
+        "attachment": 2029.58
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4289_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      340.169,
+      -758.214,
+      1690.559
+    ],
+    "tcp_mm": [
+      360.172,
+      -678.688,
+      553.336
+    ],
+    "goal_mm": [
+      360.172,
+      -678.688,
+      553.33
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1446.651,
+        "CYLINDER": 1876.612,
+        "BASE_PART": 1744.583,
+        "PISTON": 2093.34,
+        "PISTON_ARM": 1701.668,
+        "attachment": 2114.275
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "xacro",
+    "label": "4289_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      330.169,
+      -758.214,
+      1690.559
+    ],
+    "tcp_mm": [
+      350.172,
+      -678.688,
+      553.336
+    ],
+    "goal_mm": [
+      360.172,
+      -678.688,
+      553.33
+    ],
+    "delta_mm": 10.0003,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1442.626,
+        "CYLINDER": 1873.549,
+        "BASE_PART": 1741.068,
+        "PISTON": 2089.582,
+        "PISTON_ARM": 1695.292,
+        "attachment": 2111.875
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "HOME",
+    "tool_joint": 0,
+    "flange_mm": [
+      -2058.288,
+      -1729.453,
+      972.153
+    ],
+    "tcp_mm": [
+      -2058.794,
+      -1779.099,
+      -166.94
+    ],
+    "goal_mm": [
+      -2058.794,
+      -1779.099,
+      -166.94
+    ],
+    "delta_mm": 0.0,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 810.496,
+        "CYLINDER": 1191.238,
+        "BASE_PART": 910.501,
+        "PISTON": 1226.622,
+        "PISTON_ARM": 787.63,
+        "attachment": 1344.428
+      }
+    },
+    "prod26_home_against_SFF002": {
+      "intersections": [],
+      "dist_mm": {
+        "PISTON_ARM": 231.123,
+        "CYLINDER_ARM": 197.134,
+        "PISTON": 759.433,
+        "CYLINDER": 710.324,
+        "BASE_PART": 422.999,
+        "attachment": 888.679
+      }
+    },
+    "prod26_dev158_initial_tcp_delta_mm": 0.0041
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4352_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      299.39,
+      -1094.283,
+      1151.674
+    ],
+    "tcp_mm": [
+      341.807,
+      -665.784,
+      95.933
+    ],
+    "goal_mm": [
+      341.806,
+      -665.785,
+      95.928
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1092.561,
+        "CYLINDER": 1272.362,
+        "BASE_PART": 1218.207,
+        "PISTON": 1537.087,
+        "PISTON_ARM": 1369.716,
+        "attachment": 1417.064
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4352_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      290.071,
+      -1097.575,
+      1150.153
+    ],
+    "tcp_mm": [
+      332.487,
+      -669.076,
+      94.412
+    ],
+    "goal_mm": [
+      341.806,
+      -665.785,
+      95.928
+    ],
+    "delta_mm": 9.998,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1084.821,
+        "CYLINDER": 1265.361,
+        "BASE_PART": 1210.858,
+        "PISTON": 1529.918,
+        "PISTON_ARM": 1362.05,
+        "attachment": 1411.806
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4165_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      339.683,
+      -1095.306,
+      1148.187
+    ],
+    "tcp_mm": [
+      329.714,
+      -637.306,
+      104.091
+    ],
+    "goal_mm": [
+      329.713,
+      -637.306,
+      104.086
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1106.184,
+        "CYLINDER": 1289.445,
+        "BASE_PART": 1233.466,
+        "PISTON": 1553.725,
+        "PISTON_ARM": 1386.402,
+        "attachment": 1426.571
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4165_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      330.53,
+      -1099.091,
+      1146.806
+    ],
+    "tcp_mm": [
+      320.561,
+      -641.09,
+      102.71
+    ],
+    "goal_mm": [
+      329.713,
+      -637.306,
+      104.086
+    ],
+    "delta_mm": 9.9981,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1098.229,
+        "CYLINDER": 1282.263,
+        "BASE_PART": 1225.929,
+        "PISTON": 1546.405,
+        "PISTON_ARM": 1378.581,
+        "attachment": 1421.101
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4224_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      -346.185,
+      -27.309,
+      1118.586
+    ],
+    "tcp_mm": [
+      196.939,
+      -379.585,
+      180.014
+    ],
+    "goal_mm": [
+      196.939,
+      -379.586,
+      180.008
+    ],
+    "delta_mm": 0.0058,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1443.601,
+        "CYLINDER": 1762.963,
+        "BASE_PART": 1663.033,
+        "PISTON": 1988.895,
+        "PISTON_ARM": 1690.106,
+        "attachment": 1996.507
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4224_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      -354.931,
+      -27.309,
+      1113.738
+    ],
+    "tcp_mm": [
+      188.193,
+      -379.585,
+      175.166
+    ],
+    "goal_mm": [
+      196.939,
+      -379.586,
+      180.008
+    ],
+    "delta_mm": 9.9971,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1439.971,
+        "CYLINDER": 1760.024,
+        "BASE_PART": 1659.791,
+        "PISTON": 1985.316,
+        "PISTON_ARM": 1684.001,
+        "attachment": 1993.624
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4358_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -581.869,
+      1349.882
+    ],
+    "tcp_mm": [
+      185.55,
+      -383.907,
+      227.202
+    ],
+    "goal_mm": [
+      185.55,
+      -383.908,
+      227.196
+    ],
+    "delta_mm": 0.0062,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1438.827,
+        "CYLINDER": 1645.375,
+        "BASE_PART": 1583.945,
+        "PISTON": 1873.166,
+        "PISTON_ARM": 1662.135,
+        "attachment": 1884.236
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4358_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -581.869,
+      1349.882
+    ],
+    "tcp_mm": [
+      175.55,
+      -383.907,
+      227.202
+    ],
+    "goal_mm": [
+      185.55,
+      -383.908,
+      227.196
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1436.337,
+        "CYLINDER": 1642.947,
+        "BASE_PART": 1581.307,
+        "PISTON": 1869.895,
+        "PISTON_ARM": 1656.656,
+        "attachment": 1882.47
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4377_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -430.707,
+      1382.334
+    ],
+    "tcp_mm": [
+      185.55,
+      -390.918,
+      243.028
+    ],
+    "goal_mm": [
+      185.55,
+      -390.919,
+      243.022
+    ],
+    "delta_mm": 0.0062,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1461.352,
+        "CYLINDER": 1755.379,
+        "BASE_PART": 1664.876,
+        "PISTON": 1975.523,
+        "PISTON_ARM": 1670.357,
+        "attachment": 2000.639
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4377_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -430.707,
+      1382.334
+    ],
+    "tcp_mm": [
+      175.55,
+      -390.918,
+      243.028
+    ],
+    "goal_mm": [
+      185.55,
+      -390.919,
+      243.022
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1458.584,
+        "CYLINDER": 1753.103,
+        "BASE_PART": 1662.367,
+        "PISTON": 1972.422,
+        "PISTON_ARM": 1664.903,
+        "attachment": 1998.977
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4166_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -426.758,
+      1384.249
+    ],
+    "tcp_mm": [
+      185.55,
+      -406.859,
+      244.423
+    ],
+    "goal_mm": [
+      185.55,
+      -406.859,
+      244.417
+    ],
+    "delta_mm": 0.0062,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1449.894,
+        "CYLINDER": 1758.613,
+        "BASE_PART": 1663.464,
+        "PISTON": 1977.621,
+        "PISTON_ARM": 1659.542,
+        "attachment": 2004.547
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4166_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -426.758,
+      1384.249
+    ],
+    "tcp_mm": [
+      175.55,
+      -406.859,
+      244.423
+    ],
+    "goal_mm": [
+      185.55,
+      -406.859,
+      244.417
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1447.06,
+        "CYLINDER": 1756.338,
+        "BASE_PART": 1660.952,
+        "PISTON": 1974.523,
+        "PISTON_ARM": 1654.052,
+        "attachment": 2002.888
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4284_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.624,
+      -444.939,
+      1386.023
+    ],
+    "tcp_mm": [
+      185.55,
+      -426.783,
+      246.166
+    ],
+    "goal_mm": [
+      185.55,
+      -426.783,
+      246.16
+    ],
+    "delta_mm": 0.0061,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1449.033,
+        "CYLINDER": 1757.58,
+        "BASE_PART": 1661.621,
+        "PISTON": 1967.166,
+        "PISTON_ARM": 1624.448,
+        "attachment": 2010.328
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4284_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.662,
+      -444.068,
+      1386.038
+    ],
+    "tcp_mm": [
+      175.588,
+      -425.911,
+      246.181
+    ],
+    "goal_mm": [
+      185.55,
+      -426.783,
+      246.16
+    ],
+    "delta_mm": 9.9997,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1446.955,
+        "CYLINDER": 1755.91,
+        "BASE_PART": 1659.791,
+        "PISTON": 1964.638,
+        "PISTON_ARM": 1619.54,
+        "attachment": 2009.247
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4283_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      165.548,
+      -387.047,
+      1386.347
+    ],
+    "tcp_mm": [
+      185.55,
+      -446.707,
+      247.909
+    ],
+    "goal_mm": [
+      185.55,
+      -446.707,
+      247.903
+    ],
+    "delta_mm": 0.006,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1424.056,
+        "CYLINDER": 1783.39,
+        "BASE_PART": 1672.485,
+        "PISTON": 1997.903,
+        "PISTON_ARM": 1634.233,
+        "attachment": 2031.218
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4283_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      155.548,
+      -387.047,
+      1386.347
+    ],
+    "tcp_mm": [
+      175.55,
+      -446.707,
+      247.909
+    ],
+    "goal_mm": [
+      185.55,
+      -446.707,
+      247.903
+    ],
+    "delta_mm": 9.9996,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1421.17,
+        "CYLINDER": 1781.147,
+        "BASE_PART": 1669.987,
+        "PISTON": 1994.832,
+        "PISTON_ARM": 1628.663,
+        "attachment": 2029.58
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4289_origin",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      340.169,
+      -758.214,
+      1690.559
+    ],
+    "tcp_mm": [
+      360.172,
+      -678.688,
+      553.336
+    ],
+    "goal_mm": [
+      360.172,
+      -678.688,
+      553.33
+    ],
+    "delta_mm": 0.0057,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1446.651,
+        "CYLINDER": 1876.612,
+        "BASE_PART": 1744.583,
+        "PISTON": 2093.34,
+        "PISTON_ARM": 1701.668,
+        "attachment": 2114.275
+      }
+    }
+  },
+  {
+    "robot": "S158-R06",
+    "model": "hs220",
+    "mode": "csv",
+    "label": "4289_offset",
+    "tool_joint": 0.44655485482464613,
+    "flange_mm": [
+      330.169,
+      -758.214,
+      1690.559
+    ],
+    "tcp_mm": [
+      350.172,
+      -678.688,
+      553.336
+    ],
+    "goal_mm": [
+      360.172,
+      -678.688,
+      553.33
+    ],
+    "delta_mm": 10.0003,
+    "stand_bounds_mm": [
+      [
+        -1354.57,
+        -2580.12,
+        -1195.22
+      ],
+      [
+        -336.96,
+        -1562.32,
+        -181.03
+      ]
+    ],
+    "dev158": {
+      "intersections": [],
+      "dist_mm": {
+        "CYLINDER_ARM": 1442.626,
+        "CYLINDER": 1873.549,
+        "BASE_PART": 1741.068,
+        "PISTON": 2089.582,
+        "PISTON_ARM": 1695.292,
+        "attachment": 2111.875
+      }
+    }
+  }
+]

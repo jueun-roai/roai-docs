@@ -1,0 +1,160 @@
+﻿spec,station,robot,원본 AA 순번,target,보류 사유
+Full HEV LHD,station_154,S154-R01,1,FC0164,AA 사본에서 제외
+Full HEV LHD,station_154,S154-R01,2,FC0160,AA 사본에서 제외
+Full HEV LHD,station_154,S154-R01,3,FC0165,AA 사본에서 제외
+Full HEV LHD,station_154,S154-R01,4,FC0135,AA 사본에서 제외
+Full HEV LHD,station_154,S154-R01,5,FC0229,AA 사본에서 제외
+Full HEV LHD,station_154,S154-R01,6,FC0126,"HOME에서 robot과 tool, FC0126에서 fixture와 tool 간 충돌"
+Full HEV LHD,station_154,S154-R02,1,FC0228,AA 사본에서 제외
+Full HEV LHD,station_154,S154-R02,2,FC0111,AA 사본에서 제외
+Full HEV LHD,station_155,S155-R01,1,FC0279,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,2,FC0292,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,3,FC0161,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,4,FC0150,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,5,FC0143,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,6,FC0140,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,7,FC0141,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,8,FC0144,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,9,FC0146,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,10,FC0145,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,11,FC0147,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,12,FC0148,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R01,13,FC0149,robot link7과 attachment 간 충돌
+Full HEV LHD,station_155,S155-R05,1,FC0017,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R05,2,FC0021,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R05,3,FF0517,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R05,4,FF0467,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R05,5,FF0466,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R06,1,FC0042,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R06,2,FC0046,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R06,3,FF0432,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R06,4,FF0395,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_155,S155-R06,5,FF0394,fixture와 tool BASE_PART 간 충돌
+Full HEV LHD,station_158,S158-R05,1,FF0513,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,2,FC0071,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,3,FC0380,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,4,FC0055,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,5,FC0058,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,6,FC0057,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,7,FC0379,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,8,FC0056,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,9,FC0054,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,10,FC0072,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_158,S158-R05,11,FC0384,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV LHD,station_160,S160-R04,1,FC0201,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,2,FC0200,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,3,FC0199,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,4,FC0193,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,5,FC0195,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,6,FC0194,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,7,FC0340,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,8,FC0339,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,9,FC0338,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,10,FC0326,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,11,FC0250,product option과 tool 간 충돌
+Full HEV LHD,station_160,S160-R04,12,FC0249,product option과 tool 간 충돌
+Full HEV RHD,station_154,S154-R01,1,FC0164,AA 사본에서 제외
+Full HEV RHD,station_154,S154-R01,2,FC0160,AA 사본에서 제외
+Full HEV RHD,station_154,S154-R01,3,FC0165,AA 사본에서 제외
+Full HEV RHD,station_154,S154-R01,4,FC0135,AA 사본에서 제외
+Full HEV RHD,station_154,S154-R01,5,FC0229,AA 사본에서 제외
+Full HEV RHD,station_154,S154-R01,6,FC0126,"HOME에서 robot과 tool, FC0126에서 fixture와 tool 간 충돌"
+Full HEV RHD,station_154,S154-R02,1,FC0228,AA 사본에서 제외
+Full HEV RHD,station_154,S154-R02,2,FC0111,AA 사본에서 제외
+Full HEV RHD,station_155,S155-R01,1,FC0279,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,2,FC0292,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,3,FC0161,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,4,FC0150,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,5,FC0143,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,6,FC0140,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,7,FC0141,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,8,FC0144,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,9,FC0146,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,10,FC0145,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,11,FC0147,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,12,FC0148,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R01,13,FC0149,robot link7과 attachment 간 충돌
+Full HEV RHD,station_155,S155-R05,1,FC0017,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R05,2,FC0021,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R05,3,FF0517,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R05,4,FF0467,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R05,5,FF0466,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R06,1,FC0042,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R06,2,FC0046,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R06,3,FF0432,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R06,4,FF0395,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_155,S155-R06,5,FF0394,fixture와 tool BASE_PART 간 충돌
+Full HEV RHD,station_158,S158-R05,1,FF0513,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,2,FC0071,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,3,FC0380,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,4,FC0055,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,5,FC0058,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,6,FC0057,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,7,FC0379,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,8,FC0056,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,9,FC0054,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,10,FC0072,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_158,S158-R05,11,FC0384,HOME J2가 150.5602°로 상한 150°를 초과
+Full HEV RHD,station_160,S160-R04,1,FC0201,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,2,FC0200,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,3,FC0199,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,4,FC0193,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,5,FC0195,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,6,FC0194,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,7,FC0340,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,8,FC0339,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,9,FC0338,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,10,FC0326,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,11,FC0250,product option과 tool 간 충돌
+Full HEV RHD,station_160,S160-R04,12,FC0249,product option과 tool 간 충돌
+Full ICE LHD,station_154,S154-R01,1,FC0164,AA 사본에서 제외
+Full ICE LHD,station_154,S154-R01,2,FC0160,AA 사본에서 제외
+Full ICE LHD,station_154,S154-R01,3,FC0165,AA 사본에서 제외
+Full ICE LHD,station_154,S154-R01,4,FC0135,AA 사본에서 제외
+Full ICE LHD,station_154,S154-R01,5,FC0229,AA 사본에서 제외
+Full ICE LHD,station_154,S154-R01,6,FC0126,"HOME에서 robot과 tool, FC0126에서 fixture와 tool 간 충돌"
+Full ICE LHD,station_154,S154-R02,1,FC0228,AA 사본에서 제외
+Full ICE LHD,station_154,S154-R02,2,FC0111,AA 사본에서 제외
+Full ICE LHD,station_155,S155-R01,1,FC0279,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,2,FC0292,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,3,FC0161,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,4,FC0150,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,5,FC0143,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,6,FC0140,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,7,FC0141,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,8,FC0144,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,9,FC0146,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,10,FC0145,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,11,FC0147,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,12,FC0148,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R01,13,FC0149,robot link7과 attachment 간 충돌
+Full ICE LHD,station_155,S155-R05,1,FC0017,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R05,2,FC0021,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R05,3,FF0517,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R05,4,FF0467,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R05,5,FF0466,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R06,1,FC0042,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R06,2,FC0046,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R06,3,FF0432,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R06,4,FF0395,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_155,S155-R06,5,FF0394,fixture와 tool BASE_PART 간 충돌
+Full ICE LHD,station_158,S158-R05,1,FF0513,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,2,FC0071,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,3,FC0380,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,4,FC0055,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,5,FC0058,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,6,FC0057,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,7,FC0379,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,8,FC0056,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,9,FC0054,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,10,FC0072,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_158,S158-R05,11,FC0384,HOME J2가 150.5602°로 상한 150°를 초과
+Full ICE LHD,station_160,S160-R04,1,FC0201,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,2,FC0200,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,3,FC0199,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,4,FC0193,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,5,FC0195,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,6,FC0194,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,7,FC0249,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,8,FC0250,product option과 tool 간 충돌
+Full ICE LHD,station_160,S160-R04,9,FC0319,product option과 tool 간 충돌

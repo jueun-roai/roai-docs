@@ -1,0 +1,16 @@
+{
+  "submeshes": 4660,
+  "faces": 8144591,
+  "vertices": 7450947,
+  "glb": "d258f188862b82b2836d35a973e0f899b226e61a8b39107024b0f8aa74850f18",
+  "decoded": "13d8c56793bf253305c11b6478221731db95043120de7f6c67ea9f9ee6a95984",
+  "builds": 76,
+  "registrations": 0,
+  "queries": 0,
+  "pairs": 0,
+  "matches": 120,
+  "collisions": 60,
+  "max_clearance_difference_m": 0,
+  "test_faces": 154656,
+  "code": "7f9d5828fed36ffa98626abcc3a522a6e2f1b2d242e0c47faf57fd126aacbd1c"
+}

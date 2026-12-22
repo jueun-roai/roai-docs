@@ -1,0 +1,33 @@
+{
+  "calculation_recovery": {
+    "date_kst": "2026-11-03",
+    "before_exact_matches": 22782,
+    "after_exact_matches": 23080,
+    "comparison_rows": 27736,
+    "net_exact_gain": 298,
+    "recomputed_keys": 3715,
+    "world_z_m": -0.2,
+    "before_mesh_sha256": "55fa84d39f4dc2cd6e0efbff8ead13252926637dd3dc259364a124b73db7a91f",
+    "after_mesh_sha256": "232f31299272b904db3de2f9ca73932f0476fcfa522b255e8e9777e747665406",
+    "raw_mongo_sha256": "53dd38118ada25ace64149620aa14305bd7ae639fdd30bb00e1a7522c1fd643e",
+    "production_audit_pass": true,
+    "source_files": [
+      "station155-asset-application.json",
+      "station155-full16-production-audit.json",
+      "live-after-r05-1004-summary.json",
+      "live-after-s155-full16-summary.json"
+    ]
+  },
+  "display_sync": {
+    "date_kst": "2026-11-06",
+    "display_files": 4,
+    "tm_recomputed": false,
+    "source_note": "13. TM 디버깅 S155 calibration 반영.md"
+  },
+  "nov7_audit": {
+    "date_kst": "2026-11-07",
+    "documents_compared": 31621,
+    "changed_documents": 0,
+    "limitation": "11월 3일 복구 이전으로 소급하는 비교가 아님"
+  }
+}

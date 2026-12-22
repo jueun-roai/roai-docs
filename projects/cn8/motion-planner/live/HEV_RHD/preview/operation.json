@@ -1,0 +1,14 @@
+{
+  "status": {
+    "code": 0,
+    "message": "Success"
+  },
+  "operation": {
+    "id": "0001a287-02dd-7bd4-b8af-88f86e1e730d",
+    "experiment_id": "0001a286-4eb0-70ec-8fe5-53744cf5236b",
+    "product_spec_id": "0001a281-c79b-74bb-b7fc-a6c43f8f954e",
+    "action": "RUN_ENGINE",
+    "status": "COMPLETE",
+    "triggered_at": "2026-12-18T02:37:21.575169Z"
+  }
+}

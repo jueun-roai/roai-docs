@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-20T18:10:10+09:00",
+  "version": "1797757786",
+  "file": "0001a284-3ec3-7cc2-a9b7-3d4233825233.glb",
+  "head": {
+    "status": 200,
+    "bytes": "83988",
+    "etag": "\"4fdd8ccb604f135961813e9081c749c7\""
+  },
+  "files": {
+    ".jt": {
+      "sha256": "e776dc132abf96da3d0eb8414fbf33bae9b76087db66be1d3dfd1c26fcc4de5b",
+      "bytes": 40823,
+      "etag": "\"581e4761304e396ddc736e7253ff3c2c\""
+    },
+    ".glb": {
+      "sha256": "eb3a9d46121a0dfcac42369ff2a78e2f44cf8217e24d792be2d19ee7ba64f706",
+      "bytes": 83988,
+      "etag": "\"4fdd8ccb604f135961813e9081c749c7\""
+    }
+  },
+  "id": "0001a284-3ec3-7cc2-a9b7-3d4233825233"
+}

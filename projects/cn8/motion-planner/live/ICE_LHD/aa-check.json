@@ -1,0 +1,105 @@
+[
+  {
+    "station": "station_152",
+    "n": 39,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_153",
+    "n": 37,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_154",
+    "n": 5,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [
+        "FC0164",
+        "FC0160",
+        "FC0165",
+        "FC0135",
+        "FC0229",
+        "FC0228",
+        "FC0111"
+      ],
+      "restored_offsets": [
+        "FC0177"
+      ],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_155",
+    "n": 36,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_156",
+    "n": 42,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_157",
+    "n": 28,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [
+        "FC0115",
+        "FC0100"
+      ],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_158",
+    "n": 41,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_159",
+    "n": 22,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  },
+  {
+    "station": "station_160",
+    "n": 42,
+    "validation": {
+      "experiment_id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+      "omitted": [],
+      "restored_offsets": [],
+      "changed_existing_offsets": []
+    }
+  }
+]

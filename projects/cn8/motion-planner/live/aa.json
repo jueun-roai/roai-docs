@@ -1,0 +1,14 @@
+{
+  "status": {
+    "code": 0,
+    "message": "Success"
+  },
+  "experiment": {
+    "id": "0001a286-4dd2-7e1c-8116-58ad864f12dc",
+    "type": "AUTO_ASSIGN",
+    "upstream_experiment_id": "0001a281-c926-7c62-99d6-926a7ea69743",
+    "name": "CN8 | P26 AA for MP (154 partial)",
+    "description": "원본 AA 0001a282-7c57-7c10-af66-c1fac416860a. 누락된 접촉 pose를 복원한 별도 AA 사본입니다. Workspace prod 26의 수동 AA 순서로 재계산합니다. station_154는 12개 중 pose 후보가 있는 5개만 포함합니다. 다른 8개 station은 AA 배정을 유지합니다. 기존 AA와 TM은 보존합니다. 검토용이며 실기 운전용으로 검증되지 않았습니다.",
+    "created_at": "2026-12-17T23:19:36.929717Z"
+  }
+}

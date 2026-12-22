@@ -1,0 +1,41 @@
+{
+  "function": "_CollisionAdapter.check_collisions(..., return_details=True)",
+  "return_shape": "(hit, details)",
+  "recording_note": "The diagnostic wrapper saved hit and link1/link2 from the local engine function return. This is not a Console HTTP API response.",
+  "sample": "S155-R06 / target 2658 / flip T / 191 degrees / origin",
+  "old": {
+    "variant": "origin",
+    "tool_pct": 0.0,
+    "q": [
+      -0.6233738595269964,
+      1.240708511070637,
+      -0.16766474012430568,
+      -1.100731632682785,
+      0.952861493405412,
+      1.1188149950829276
+    ],
+    "hit": true,
+    "pairs": [
+      {
+        "link1": "robot:0001a13a-6cb9-7f80-a2ea-dc098c40d93b:link0",
+        "link2": "static:fac:station_155:BD-1BB-BLD-55-ET-ETC-SFF-002-CM"
+      }
+    ]
+  },
+  "new": {
+    "variant": "origin",
+    "tool_pct": 0.0,
+    "q": [
+      -0.6233738595269964,
+      1.240708511070637,
+      -0.16766474012430568,
+      -1.100731632682785,
+      0.952861493405412,
+      1.1188149950829276
+    ],
+    "hit": false,
+    "pairs": []
+  },
+  "controls": "Same joint angles and tool opening; pair verification confirms identical Snapshot and bake units, with only the SFF-002 mesh URI content changed.",
+  "limitation": "Identifies the two colliding objects, not contact coordinates, triangles or penetration depth."
+}

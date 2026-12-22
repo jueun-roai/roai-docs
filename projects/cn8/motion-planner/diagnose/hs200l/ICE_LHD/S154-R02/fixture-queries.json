@@ -1,0 +1,24 @@
+{
+  "fix:station_154:BD-1BB-BLD-54-ET-ETC-SFF-001-CM": {
+    "submeshes": 4660,
+    "faces": 8144591,
+    "vertices": 7450947,
+    "glb": "d258f188862b82b2836d35a973e0f899b226e61a8b39107024b0f8aa74850f18",
+    "decoded": "13d8c56793bf253305c11b6478221731db95043120de7f6c67ea9f9ee6a95984",
+    "builds": 1901,
+    "registrations": 3,
+    "queries": 274807,
+    "pairs": 4293936
+  },
+  "fac:station_154:BD-1BB-BLD-54-ET-ETC-SFF-003-CM": {
+    "submeshes": 3659,
+    "faces": 2561346,
+    "vertices": 2545541,
+    "glb": "5bb7a1bafd59a8c91dc915786f0377fee5395fda636c972f26fb6737d3c54a8a",
+    "decoded": "fdc5cf97fd9ad9a42c36931afe70c1e0e5dcecafaea5370af828c6ae4b0d06ff",
+    "builds": 3,
+    "registrations": 3,
+    "queries": 274807,
+    "pairs": 9529
+  }
+}

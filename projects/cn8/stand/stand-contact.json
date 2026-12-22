@@ -1,0 +1,561 @@
+{
+  "S152-R01": {
+    "stand_id": "0001a284-3e78-7c8f-98cd-45b605da23ea",
+    "robot_id": "0001a280-c7de-72a7-a987-62656af7af99",
+    "manual_aa": 40,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        2230.6655290482,
+        2076.819842104713,
+        -829.4637413977254
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.0005065244371710416
+    },
+    "source_sha256": "c394545e377b45a4fb09c55c83f46256a4d9b5fb44a08c35e04f521aad598c95"
+  },
+  "S152-R02": {
+    "stand_id": "0001a284-3ebe-76cd-adae-71edd85daed1",
+    "robot_id": "0001a280-c7e7-74cb-b8dd-808b7f303734",
+    "manual_aa": 36,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 19.557225149656503
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        3202.2085422097534,
+        -2031.1134742562776,
+        -708.4124292722404
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "c394545e377b45a4fb09c55c83f46256a4d9b5fb44a08c35e04f521aad598c95"
+  },
+  "S152-R03": {
+    "stand_id": "0001a284-3ebe-78fb-afb6-f9cf48036681",
+    "robot_id": "0001a280-c7ec-753a-86a8-43644c1354cc",
+    "manual_aa": 48,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 61.88501282816428
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.004057254704812502
+    },
+    "source_sha256": "c394545e377b45a4fb09c55c83f46256a4d9b5fb44a08c35e04f521aad598c95"
+  },
+  "S152-R04": {
+    "stand_id": "0001a284-3ebf-72fb-af88-6167fdbb566c",
+    "robot_id": "0001a280-c7f0-7282-a0d1-0ecfe7769ef9",
+    "manual_aa": 48,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 88.37226246272401
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.004004481134901694
+    },
+    "source_sha256": "c394545e377b45a4fb09c55c83f46256a4d9b5fb44a08c35e04f521aad598c95"
+  },
+  "S153-R01": {
+    "stand_id": "0001a284-3ec0-713a-b80f-820c79e59f06",
+    "robot_id": "0001a280-c7f6-7e12-a6a5-55fa08d5af2c",
+    "manual_aa": 46,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 66.93455736714894
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.0021335882064125963
+    },
+    "source_sha256": "12820d64681da84620116359261527002b1697e5c7535b0982e832cc5a2551d6"
+  },
+  "S153-R02": {
+    "stand_id": "0001a284-3ec0-7ee2-863f-bc54f059835b",
+    "robot_id": "0001a280-c7fa-78e3-85ee-e6c4a20cca0c",
+    "manual_aa": 38,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        3125.000238418579,
+        -2600.0001430511475,
+        -217.00000762939453
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.0025620691171825503
+    },
+    "source_sha256": "12820d64681da84620116359261527002b1697e5c7535b0982e832cc5a2551d6"
+  },
+  "S153-R05": {
+    "stand_id": "0001a284-3ec1-71e6-9d3e-88787e8b2d32",
+    "robot_id": "0001a280-c7ff-71ff-85c2-d9bf6a721800",
+    "manual_aa": 52,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 28.257626503374492
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 9.723869088627915e-08
+    },
+    "source_sha256": "12820d64681da84620116359261527002b1697e5c7535b0982e832cc5a2551d6"
+  },
+  "S153-R06": {
+    "stand_id": "0001a284-3ec1-7f68-8723-5ee4675c61f0",
+    "robot_id": "0001a280-c803-7b1c-a334-775c15341ffa",
+    "manual_aa": 12,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        -572.0981127320744,
+        -2338.8345628984835,
+        -507.6738920032422
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.0025557788664810556
+    },
+    "source_sha256": "12820d64681da84620116359261527002b1697e5c7535b0982e832cc5a2551d6"
+  },
+  "S154-R01": {
+    "stand_id": "0001a284-3ec2-73c0-96d8-eab428ff734c",
+    "robot_id": "0001a280-c809-7e8d-9502-047190f0884e",
+    "manual_aa": 24,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        1002.0109981298447,
+        3002.0109981298447,
+        -200.00000000000003
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        1002.0109981298447,
+        3002.0109981298447,
+        -200.00000000000003
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "1bc05f6ea5d8139d00029bf138b5a7c923d52bbe16cb1b52e53fa1fdd512d271"
+  },
+  "S154-R02": {
+    "stand_id": "0001a284-3ec2-79da-9673-10051c3fe7d3",
+    "robot_id": "0001a280-c80e-753c-9a4b-93654c552086",
+    "manual_aa": 24,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        927.552261968004,
+        -3671.572801641862,
+        -233.80829587209448
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        927.552261968004,
+        -3671.572801641862,
+        -233.80829587209448
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "1bc05f6ea5d8139d00029bf138b5a7c923d52bbe16cb1b52e53fa1fdd512d271"
+  },
+  "S155-R01": {
+    "stand_id": "0001a284-3ec3-7cc2-a9b7-3d4233825233",
+    "robot_id": "0001a280-c815-72a4-a6e1-1599bd691573",
+    "manual_aa": 52,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 187.3217765004225
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 2.3555923475040785e-05
+    },
+    "source_sha256": "a491045ed6f5619101f78b6677307c6d270b2d118462167b898cf3ae2f98a11e"
+  },
+  "S155-R02": {
+    "stand_id": "0001a284-3ec4-7f86-ba46-100e660c9586",
+    "robot_id": "0001a280-c819-7144-90e0-8ac0271fdbcb",
+    "manual_aa": 54,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 30.68710494530913
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 4.839925580029867e-05
+    },
+    "source_sha256": "a491045ed6f5619101f78b6677307c6d270b2d118462167b898cf3ae2f98a11e"
+  },
+  "S155-R05": {
+    "stand_id": "0001a284-3ec6-7195-940c-c0d28d970e2d",
+    "robot_id": "0001a280-c821-7f4a-a22a-422e7d07c735",
+    "manual_aa": 20,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 201.62110029110315
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        -768.3523888427428,
+        2727.722407849396,
+        -495.4067295705993
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "a491045ed6f5619101f78b6677307c6d270b2d118462167b898cf3ae2f98a11e"
+  },
+  "S155-R06": {
+    "stand_id": "0001a284-3ec5-7c97-afb1-5251037e7aa2",
+    "robot_id": "0001a280-c826-7100-b445-5307684ca7f7",
+    "manual_aa": 20,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 222.32232732958934
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        -481.5466554222474,
+        -2213.9320728355146,
+        -493.605475274316
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "a491045ed6f5619101f78b6677307c6d270b2d118462167b898cf3ae2f98a11e"
+  },
+  "S156-R03": {
+    "stand_id": "0001a284-3ec7-7689-b111-4dcd113b6fce",
+    "robot_id": "0001a280-c82d-7563-a18c-a3fb56ed9af9",
+    "manual_aa": 40,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 85.29882265060718
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 2.555880116717985e-05
+    },
+    "source_sha256": "6d853d8083dd545a72e40de8dbf651bc6c64d3c80b84d4029c4276f671c094ca"
+  },
+  "S156-R04": {
+    "stand_id": "0001a284-3ec8-77b4-9cb0-cbe02c79e6d2",
+    "robot_id": "0001a280-c832-72fb-a6e2-3dce1c648a78",
+    "manual_aa": 40,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        2720.0000286102295,
+        -2880.000114440918,
+        -400.0000059604645
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 0.00010216534887729029
+    },
+    "source_sha256": "6d853d8083dd545a72e40de8dbf651bc6c64d3c80b84d4029c4276f671c094ca"
+  },
+  "S156-R05": {
+    "stand_id": "0001a284-3ec9-7827-9236-c83940267afd",
+    "robot_id": "0001a280-c836-7fe6-8805-8f1c5b21c840",
+    "manual_aa": 44,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 10.430325333352586
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        -874.7530360768147,
+        1859.351478458788,
+        -188.67497886449215
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "6d853d8083dd545a72e40de8dbf651bc6c64d3c80b84d4029c4276f671c094ca"
+  },
+  "S156-R06": {
+    "stand_id": "0001a284-3eca-778c-8897-b9f9d2d5d491",
+    "robot_id": "0001a280-c83a-7a25-b4cf-b87f5016e9a9",
+    "manual_aa": 44,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 36.82157490018687
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        -945.5296926296505,
+        -2670.553181407489,
+        -142.28866491759163
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "6d853d8083dd545a72e40de8dbf651bc6c64d3c80b84d4029c4276f671c094ca"
+  },
+  "S157-R05": {
+    "stand_id": "0001a284-3ecb-7368-a7a8-68e3d77e50bb",
+    "robot_id": "0001a280-c841-7214-9293-fb3ff19a0823",
+    "manual_aa": 56,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        182.96383053231224,
+        2094.301666202235,
+        -404.58830876745003
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 1.7760992832872795e-07
+    },
+    "source_sha256": "7e747f7c6455a9c54ad46001ff07c6be03cc458da25da4d353ee6390922e5307"
+  },
+  "S157-R06": {
+    "stand_id": "0001a284-3ecc-75b4-b4a3-86a801b51d46",
+    "robot_id": "0001a280-c845-73b5-8c30-12c45f56be6d",
+    "manual_aa": 56,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 11.82975524455382
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 5.518600679061498e-05
+    },
+    "source_sha256": "7e747f7c6455a9c54ad46001ff07c6be03cc458da25da4d353ee6390922e5307"
+  },
+  "S158-R03": {
+    "stand_id": "0001a284-3ecd-73ae-819a-a3413508e507",
+    "robot_id": "0001a280-c84d-7557-baf9-86b0f27b77f2",
+    "manual_aa": 42,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 236.99448453140747
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        1430.7480314835084,
+        2643.269461522652,
+        -252.79684428545463
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "89da97edffb10e38108fb93f3fcc4f76e081f7d12639352b50223403446e430a"
+  },
+  "S158-R04": {
+    "stand_id": "0001a284-3ecf-7ba0-ace5-d16197b5ef3c",
+    "robot_id": "0001a280-c851-7eee-ba7f-b307b4dcfe3a",
+    "manual_aa": 48,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        1720.0000286102295,
+        -2730.0000190734863,
+        -430.0000071525574
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 2.86394003050787e-05
+    },
+    "source_sha256": "89da97edffb10e38108fb93f3fcc4f76e081f7d12639352b50223403446e430a"
+  },
+  "S158-R05": {
+    "stand_id": "0001a284-3ece-7b9e-ac9c-f9c214d68068",
+    "robot_id": "0001a280-c855-7f52-8adb-6b224a4503a7",
+    "manual_aa": 44,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 49.612974139959135
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        -495.8064985349322,
+        2287.350685826241,
+        -545.2928013337769
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "89da97edffb10e38108fb93f3fcc4f76e081f7d12639352b50223403446e430a"
+  },
+  "S158-R06": {
+    "stand_id": "0001a284-3ecf-78ac-b9cc-9a4ac9968cb6",
+    "robot_id": "0001a280-c85a-725c-80c4-92672314509e",
+    "manual_aa": 36,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 7.97571622221735
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 8.68709948086414e-06
+    },
+    "source_sha256": "89da97edffb10e38108fb93f3fcc4f76e081f7d12639352b50223403446e430a"
+  },
+  "S159-R01": {
+    "stand_id": "0001a284-3ed0-785a-886e-d55be3f47217",
+    "robot_id": "0001a280-c861-7b44-864c-24935438b349",
+    "manual_aa": 24,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        1355.5230326403666,
+        2386.9441626831417,
+        -400.1737887990979
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        1505.7330873934732,
+        2458.942741761525,
+        -399.9986054935325
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "249252c5523777f31e22016ed42bd02b38f9fc49885e8f26f1404e87cb5a8b85"
+  },
+  "S159-R02": {
+    "stand_id": "0001a284-3ed1-77fa-b719-0a90504ef364",
+    "robot_id": "0001a280-c865-7668-8675-bf3d30155512",
+    "manual_aa": 24,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        1575.0000476837158,
+        -3025.0000953674316,
+        -450.00001788139343
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 2.2171572506651856e-05
+    },
+    "source_sha256": "249252c5523777f31e22016ed42bd02b38f9fc49885e8f26f1404e87cb5a8b85"
+  },
+  "S159-R04": {
+    "stand_id": "0001a284-3ed2-7979-87a1-a5814bbf0958",
+    "robot_id": "0001a280-c86a-772f-882d-40931a0c904d",
+    "manual_aa": 40,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        -756.0364306750052,
+        -2954.934325218598,
+        -497.27993950684515
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 4.845895084686234e-05
+    },
+    "source_sha256": "249252c5523777f31e22016ed42bd02b38f9fc49885e8f26f1404e87cb5a8b85"
+  },
+  "S160-R03": {
+    "stand_id": "0001a284-3ed3-71cd-9bcc-66a9547b4829",
+    "robot_id": "0001a280-c872-7589-88c3-21e484c3145b",
+    "manual_aa": 48,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        1430.0000667572021,
+        2720.0000286102295,
+        -430.0000071525574
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 3.7578126026691184e-06
+    },
+    "source_sha256": "aac81fc290400aaec7fd64c3fb822bd3ea4f56647014d0339c66a049917249a3"
+  },
+  "S160-R04": {
+    "stand_id": "0001a284-3ed4-75ea-b064-2974993707c3",
+    "robot_id": "0001a280-c876-7dbc-9f42-dae3f3764704",
+    "manual_aa": 42,
+    "original_26": {
+      "intersects": false,
+      "clearance_mm": 23.93929562861269
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 1.5332742361617537e-05
+    },
+    "source_sha256": "aac81fc290400aaec7fd64c3fb822bd3ea4f56647014d0339c66a049917249a3"
+  },
+  "S160-R05": {
+    "stand_id": "0001a284-3ed5-7cd7-bdd4-9300ec54db51",
+    "robot_id": "0001a280-c87a-794b-bf37-def3efb3ff97",
+    "manual_aa": 36,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        -1228.291150550757,
+        2251.7335866889553,
+        -257.5847768645485
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": false,
+      "clearance_mm": 4.220408183838372e-05
+    },
+    "source_sha256": "aac81fc290400aaec7fd64c3fb822bd3ea4f56647014d0339c66a049917249a3"
+  },
+  "S160-R06": {
+    "stand_id": "0001a284-3ed5-77c0-98d1-9154d4e1e463",
+    "robot_id": "0001a280-c87e-710f-b5a6-631f5d0d0ed0",
+    "manual_aa": 44,
+    "original_26": {
+      "intersects": true,
+      "example_mm": [
+        -524.174327502997,
+        -2709.8831225999193,
+        -611.4547768197265
+      ],
+      "clearance_mm": 0.0
+    },
+    "original_158": {
+      "intersects": true,
+      "example_mm": [
+        -23.6693850590583,
+        -2729.2274599858433,
+        -611.3596696415774
+      ],
+      "clearance_mm": 0.0
+    },
+    "source_sha256": "aac81fc290400aaec7fd64c3fb822bd3ea4f56647014d0339c66a049917249a3"
+  }
+}
