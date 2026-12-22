@@ -19,7 +19,6 @@ a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px;tex
 a:hover{text-decoration-color:currentColor}
 a:focus-visible{outline:3px solid #db8700;outline-offset:4px;border-radius:2px}
 section{margin-top:10px}
-section+section{margin-top:38px}
 h2{font-size:1rem;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:9px}
 ul{list-style:none;padding:0}
 li{border-bottom:1px solid var(--line);padding:17px 0 18px}
@@ -43,7 +42,7 @@ footer p{margin-top:8px}
 <p>Workspace prod 26의 수동 AA를 Console dev 158로 옮겨 TM을 다시 계산했습니다. Console prod 139로 이관한 뒤 4개 spec을 대조한 결과, <strong>AA 1,222건의 robot 배정과 작업 순서가 모두 일치했습니다.</strong></p>
 </header>
 <section>
-<h2>이관 결과</h2>
+<h2>가이드와 검증 기록</h2>
 <ul>
 <li>
 <h3><a href="migration/CN8-AA.html#guide">CN8 이관 가이드</a></h3>
@@ -53,24 +52,18 @@ footer p{margin-top:8px}
 <li>
 <h3><a href="console-139/CN8-Console-139-verification.html">Console prod 139 최종 검증</a></h3>
 <p>Console dev 158과 spec별 TM 결과, AA 배정, Pose Finder 상세 각도를 대조한 화면입니다.</p>
-<div class="links"><a href="console-139/CN8-Console-139-verification.pdf">검증 보고서 PDF</a><a href="history/index.html">이관 일정과 Linear 작업 기록</a></div>
+<div class="links"><a href="console-139/CN8-Console-139-verification.pdf">검증 보고서 PDF</a></div>
+</li>
+<li>
+<h3><a href="history/index.html">재이관 이력</a></h3>
+<p>12월 15일부터 22일까지의 작업 9건과 프로젝트 종료 내역을 확인합니다.</p>
+<div class="links"><a href="history/CN8-Linear.csv">진행 이력 CSV</a><a href="history/CN8-project-close.csv">프로젝트 종료 내역 CSV</a></div>
 </li>
 </ul>
 </section>
-<section>
-<h2>시점별 조사와 실험</h2>
-<ul>
-<li><h3><a href="migration/CN8-TM.html">12월 22일 오전의 TM 판정 비교</a></h3><p>10시 05분에 조회한 target별 status와 후보 robot 목록입니다. 13시 38분 검증을 마치기 전의 기록입니다.</p></li>
-<li><h3><a href="robot-models/HS165-data-guide.html">12월 21일 현대 robot의 모델 기준</a></h3><p>HS165-02의 표시와 계산에 쓰는 데이터를 구분하고 <a href="robot-models/Hyundai-HS165-J2-inquiry.html">4개 모델의 URDF와 TM 결과</a>를 비교합니다.</p></li>
-<li><h3><a href="stand/index.html">12월 20일 SFF-002 복원 검증</a></h3><p>8개 station에서 stand와 facility를 분리한 뒤 robot 31대의 pose와 접촉 여부를 확인했습니다.</p></li>
-<li><h3><a href="motion-planner/index.html">12월 18일 Motion Planner 실험</a></h3><p>Console dev 158의 수동 AA 순서에 따라 <a href="motion-planner/replay/index.html">robot별 경로를 3D로 재생</a>합니다. MP는 운영 이관에서 제외했습니다.</p></li>
-<li><h3><a href="tm-cases/index.html">11월 9~10일 TM 사례 20건</a></h3><p>형상, robot 기준, pose 표시와 저장 상태를 당시 화면과 함께 살펴봅니다. Console 반영 상태는 조사 당시 기준입니다.</p></li>
-</ul>
-</section>
 <footer>
-<b>온라인 원문</b>
-<div class="links"><a href="https://cn8-migration-guide-1222.je-park977258.chatgpt.site/#guide">CN8 이관 가이드 ↗</a><a href="https://cn8-tm-cases.je-park977258.chatgpt.site/">CN8 TM 사례와 Console 반영 ↗</a></div>
-<p>문서와 3D 자료는 이 폴더에서 열립니다. Sites와 사내 서비스 링크에는 각 서비스의 접근 권한이 필요합니다.</p>
+<div class="links"><a href="https://cn8-migration-guide-1222.je-park977258.chatgpt.site/#guide">CN8 이관 가이드 원문 ↗</a><a href="https://github.com/jueun-roai/roai-docs/tree/aff48144bad16e579fb2df295c6200d25e2f0d5e/projects/cn8">이전 커밋의 조사와 실험 자료 ↗</a></div>
+<p>위 세 문서는 오프라인에서 열 수 있습니다. Sites와 사내 서비스에는 별도 접근 권한이 필요합니다.</p>
 </footer>
 </main>
 </body>
